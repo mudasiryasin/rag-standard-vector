@@ -1,0 +1,98 @@
+{
+ "system": "A",
+ "id": "q08",
+ "question": "How can I guarantee that some code runs at the end, whether or not something went wrong?",
+ "run_at": "2026-12-16T03:23:51",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/errors#013",
+   "score": 0.68624,
+   "sections": [
+    "defining-clean-up-actions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions"
+  },
+  {
+   "rank": 2,
+   "id": "library/contextlib#021",
+   "score": 0.68331,
+   "sections": [
+    "replacing-any-use-of-try-finally-and-flag-variables"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/contextlib.html#replacing-any-use-of-try-finally-and-flag-variables"
+  },
+  {
+   "rank": 3,
+   "id": "tutorial/errors#012",
+   "score": 0.68268,
+   "sections": [
+    "defining-clean-up-actions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions"
+  },
+  {
+   "rank": 4,
+   "id": "howto/a-conceptual-overview-of-asyncio#011",
+   "score": 0.67385,
+   "sections": [
+    "await"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/a-conceptual-overview-of-asyncio.html#await"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/errors#014",
+   "score": 0.67125,
+   "sections": [
+    "defining-clean-up-actions",
+    "predefined-clean-up-actions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions"
+  }
+ ],
+ "answer": "Use a `finally` clause on a `try` statement. The code inside `finally` is executed every time the `try` block finishes, regardless of whether it returned normally, raised an exception, or executed a `break`/`continue`/`return` (the latter can override the exception). This guarantees cleanup or other end‑of‑operation actions:\n\n```python\ndef do_something():\n    try:\n        # main work that may fail\n        result = risky_operation()\n        return result\n    finally:\n        # always runs\n        cleanup_resources()\n```\n\nThe `finally` block runs in all cases, even when an exception is re‑raised after it [1][3].",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  3
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions",
+  "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  38.66,
+  40.03,
+  37.33,
+  47.47,
+  66.88
+ ],
+ "generation_s": 1.144,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1762,
+  "completion_tokens": 187,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "88",
+  "x-ratelimit-remaining-tokens": "6016",
+  "x-ratelimit-reset-requests": "2h52m48s",
+  "x-ratelimit-reset-tokens": "14.879s"
+ }
+}

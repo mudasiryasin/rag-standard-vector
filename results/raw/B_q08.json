@@ -1,0 +1,433 @@
+{
+ "system": "B",
+ "id": "q08",
+ "question": "How can I guarantee that some code runs at the end, whether or not something went wrong?",
+ "run_at": "2026-12-16T03:29:45",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/errors#007",
+   "score": -6.63438,
+   "sections": [
+    "handling-exceptions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/errors.html#handling-exceptions"
+  },
+  {
+   "rank": 2,
+   "id": "tutorial/controlflow#006",
+   "score": -6.76007,
+   "sections": [
+    "else-clauses-on-loops"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#else-clauses-on-loops"
+  },
+  {
+   "rank": 3,
+   "id": "tutorial/errors#014",
+   "score": -7.25183,
+   "sections": [
+    "defining-clean-up-actions",
+    "predefined-clean-up-actions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions"
+  },
+  {
+   "rank": 4,
+   "id": "howto/unicode#021",
+   "score": -7.7958,
+   "sections": [
+    "reading-and-writing-unicode-data"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/unicode.html#reading-and-writing-unicode-data"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/modules#005",
+   "score": -8.31094,
+   "sections": [
+    "executing-modules-as-scripts"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/modules.html#executing-modules-as-scripts"
+  }
+ ],
+ "answer": "Use a `finally` clause on a `try` statement; the code in the `finally` block is executed no matter how the `try` block terminates—whether it completes normally, raises an exception that is caught, or raises an uncaught exception【3】.  \n\n```python\ntry:\n    # code that may fail\n    result = do_something()\nexcept SomeError:\n    handle_error()\nfinally:\n    clean_up_resources()   # always runs\n```",
+ "insufficient": false,
+ "cited_passages": [
+  3
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/errors.html#defining-clean-up-actions"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  6322.8,
+  5148.48,
+  5124.36,
+  5031.23,
+  5082.7
+ ],
+ "generation_s": 1.286,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1708,
+  "completion_tokens": 120,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "76",
+  "x-ratelimit-remaining-tokens": "6182",
+  "x-ratelimit-reset-requests": "5h45m36s",
+  "x-ratelimit-reset-tokens": "13.635s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "library/contextlib#021",
+    14.74929
+   ],
+   [
+    "tutorial/errors#014",
+    13.74446
+   ],
+   [
+    "tutorial/modules#005",
+    12.89774
+   ],
+   [
+    "howto/logging#000",
+    12.08788
+   ],
+   [
+    "tutorial/introduction#000",
+    11.80745
+   ],
+   [
+    "howto/unicode#021",
+    11.40403
+   ],
+   [
+    "tutorial/controlflow#008",
+    10.97957
+   ],
+   [
+    "tutorial/introduction#011",
+    10.15077
+   ],
+   [
+    "howto/logging#018",
+    9.69016
+   ],
+   [
+    "howto/functional#019",
+    9.64906
+   ],
+   [
+    "howto/argparse#006",
+    9.57774
+   ],
+   [
+    "library/pathlib#016",
+    9.37785
+   ],
+   [
+    "howto/regex#047",
+    9.3256
+   ],
+   [
+    "tutorial/inputoutput#016",
+    9.04261
+   ],
+   [
+    "howto/functional#002",
+    8.88422
+   ],
+   [
+    "tutorial/errors#012",
+    8.81566
+   ],
+   [
+    "howto/functional#001",
+    8.71553
+   ],
+   [
+    "howto/regex#025",
+    8.57584
+   ],
+   [
+    "howto/regex#008",
+    8.4948
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#001",
+    8.46164
+   ]
+  ],
+  "dense": [
+   [
+    "tutorial/errors#013",
+    0.68624
+   ],
+   [
+    "library/contextlib#021",
+    0.68331
+   ],
+   [
+    "tutorial/errors#012",
+    0.68268
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#011",
+    0.67385
+   ],
+   [
+    "tutorial/errors#014",
+    0.67125
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#007",
+    0.67026
+   ],
+   [
+    "tutorial/controlflow#004",
+    0.65693
+   ],
+   [
+    "tutorial/errors#022",
+    0.65629
+   ],
+   [
+    "tutorial/controlflow#006",
+    0.65569
+   ],
+   [
+    "tutorial/errors#007",
+    0.65277
+   ],
+   [
+    "library/concurrent.futures#003",
+    0.64967
+   ],
+   [
+    "library/contextlib#018",
+    0.64821
+   ],
+   [
+    "tutorial/stdlib#002",
+    0.64818
+   ],
+   [
+    "library/concurrent.futures#015",
+    0.64801
+   ],
+   [
+    "tutorial/controlflow#005",
+    0.64786
+   ],
+   [
+    "howto/functional#021",
+    0.64536
+   ],
+   [
+    "tutorial/errors#001",
+    0.64429
+   ],
+   [
+    "howto/logging#025",
+    0.6436
+   ],
+   [
+    "tutorial/errors#009",
+    0.64188
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#019",
+    0.64095
+   ]
+  ],
+  "fused": [
+   [
+    "library/contextlib#021",
+    0.03252
+   ],
+   [
+    "tutorial/errors#014",
+    0.03151
+   ],
+   [
+    "tutorial/errors#012",
+    0.02903
+   ],
+   [
+    "tutorial/errors#013",
+    0.01639
+   ],
+   [
+    "tutorial/modules#005",
+    0.01587
+   ],
+   [
+    "howto/logging#000",
+    0.01562
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#011",
+    0.01562
+   ],
+   [
+    "tutorial/introduction#000",
+    0.01538
+   ],
+   [
+    "howto/unicode#021",
+    0.01515
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#007",
+    0.01515
+   ],
+   [
+    "tutorial/controlflow#004",
+    0.01493
+   ],
+   [
+    "tutorial/controlflow#008",
+    0.01493
+   ],
+   [
+    "tutorial/introduction#011",
+    0.01471
+   ],
+   [
+    "tutorial/errors#022",
+    0.01471
+   ],
+   [
+    "tutorial/controlflow#006",
+    0.01449
+   ],
+   [
+    "howto/logging#018",
+    0.01449
+   ],
+   [
+    "tutorial/errors#007",
+    0.01429
+   ],
+   [
+    "howto/functional#019",
+    0.01429
+   ],
+   [
+    "howto/argparse#006",
+    0.01408
+   ],
+   [
+    "library/concurrent.futures#003",
+    0.01408
+   ]
+  ],
+  "reranked": [
+   [
+    "tutorial/errors#007",
+    -6.63438
+   ],
+   [
+    "tutorial/controlflow#006",
+    -6.76007
+   ],
+   [
+    "tutorial/errors#014",
+    -7.25183
+   ],
+   [
+    "howto/unicode#021",
+    -7.7958
+   ],
+   [
+    "tutorial/modules#005",
+    -8.31094
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#007",
+    -8.56587
+   ],
+   [
+    "tutorial/errors#012",
+    -8.82828
+   ],
+   [
+    "library/contextlib#021",
+    -8.91684
+   ],
+   [
+    "howto/argparse#006",
+    -9.11243
+   ],
+   [
+    "howto/logging#000",
+    -9.44937
+   ],
+   [
+    "library/concurrent.futures#003",
+    -9.49541
+   ],
+   [
+    "howto/logging#018",
+    -9.62371
+   ],
+   [
+    "tutorial/introduction#000",
+    -9.64811
+   ],
+   [
+    "howto/functional#019",
+    -9.94796
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#011",
+    -10.17023
+   ],
+   [
+    "tutorial/introduction#011",
+    -10.37856
+   ],
+   [
+    "tutorial/controlflow#008",
+    -10.51074
+   ],
+   [
+    "tutorial/errors#022",
+    -10.69
+   ],
+   [
+    "tutorial/errors#013",
+    -10.72884
+   ],
+   [
+    "tutorial/controlflow#004",
+    -11.14099
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 8.85,
+  "dense": 59.18,
+  "fuse": 0.11,
+  "rerank": 5020.68,
+  "total": 5082.6
+ }
+}

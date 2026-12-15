@@ -1,0 +1,433 @@
+{
+ "system": "B",
+ "id": "q09",
+ "question": "Two of my projects need different versions of the same library. How do I stop them conflicting?",
+ "run_at": "2026-12-16T03:30:15",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/venv#000",
+   "score": -2.51794,
+   "sections": [
+    "introduction"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/venv.html#introduction"
+  },
+  {
+   "rank": 2,
+   "id": "howto/argparse#022",
+   "score": -3.86956,
+   "sections": [
+    "specifying-ambiguous-arguments",
+    "conflicting-options"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/argparse.html#specifying-ambiguous-arguments"
+  },
+  {
+   "rank": 3,
+   "id": "howto/argparse#026",
+   "score": -5.4298,
+   "sections": [
+    "conflicting-options"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/argparse.html#conflicting-options"
+  },
+  {
+   "rank": 4,
+   "id": "howto/logging#030",
+   "score": -6.52859,
+   "sections": [
+    "custom-levels"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/logging.html#custom-levels"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/modules#007",
+   "score": -7.23387,
+   "sections": [
+    "compiled-python-files"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/modules.html#compiled-python-files"
+  }
+ ],
+ "answer": "Create a separate virtual environment for each project, installing the required library version inside its own environment; this isolates the installations so the versions do not conflict [1].",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/venv.html#introduction"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4754.91,
+  4733.23,
+  4804.07,
+  4652.91,
+  4691.29
+ ],
+ "generation_s": 1.704,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1288,
+  "completion_tokens": 50,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "75",
+  "x-ratelimit-remaining-tokens": "6592",
+  "x-ratelimit-reset-requests": "6h0m0s",
+  "x-ratelimit-reset-tokens": "10.559s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "tutorial/venv#000",
+    13.98714
+   ],
+   [
+    "tutorial/modules#007",
+    11.97354
+   ],
+   [
+    "howto/logging#030",
+    10.19209
+   ],
+   [
+    "howto/unicode#000",
+    9.85478
+   ],
+   [
+    "tutorial/stdlib2#008",
+    9.07992
+   ],
+   [
+    "tutorial/controlflow#031",
+    9.0254
+   ],
+   [
+    "howto/argparse#029",
+    8.84741
+   ],
+   [
+    "howto/argparse#022",
+    8.71399
+   ],
+   [
+    "library/itertools#017",
+    8.53597
+   ],
+   [
+    "tutorial/introduction#017",
+    8.33874
+   ],
+   [
+    "howto/argparse#026",
+    8.30545
+   ],
+   [
+    "library/itertools#034",
+    8.28847
+   ],
+   [
+    "tutorial/stdlib2#010",
+    8.21825
+   ],
+   [
+    "howto/argparse#028",
+    8.0474
+   ],
+   [
+    "tutorial/classes#002",
+    8.01719
+   ],
+   [
+    "library/itertools#016",
+    7.88953
+   ],
+   [
+    "howto/functional#008",
+    7.8776
+   ],
+   [
+    "howto/regex#027",
+    7.82185
+   ],
+   [
+    "howto/enum#033",
+    7.70687
+   ],
+   [
+    "howto/functional#028",
+    7.68921
+   ]
+  ],
+  "dense": [
+   [
+    "tutorial/venv#000",
+    0.72087
+   ],
+   [
+    "howto/argparse#022",
+    0.64331
+   ],
+   [
+    "library/pathlib#038",
+    0.6246
+   ],
+   [
+    "tutorial/stdlib2#006",
+    0.61441
+   ],
+   [
+    "tutorial/stdlib2#000",
+    0.61412
+   ],
+   [
+    "howto/logging#030",
+    0.61335
+   ],
+   [
+    "tutorial/venv#004",
+    0.61246
+   ],
+   [
+    "howto/enum#006",
+    0.6115
+   ],
+   [
+    "tutorial/classes#016",
+    0.60545
+   ],
+   [
+    "tutorial/datastructures#028",
+    0.60353
+   ],
+   [
+    "howto/argparse#024",
+    0.59938
+   ],
+   [
+    "library/pathlib#060",
+    0.59849
+   ],
+   [
+    "library/pathlib#032",
+    0.59704
+   ],
+   [
+    "tutorial/modules#011",
+    0.59666
+   ],
+   [
+    "howto/descriptor#013",
+    0.5955
+   ],
+   [
+    "library/pathlib#061",
+    0.59507
+   ],
+   [
+    "tutorial/modules#014",
+    0.5946
+   ],
+   [
+    "library/pathlib#023",
+    0.59332
+   ],
+   [
+    "tutorial/modules#012",
+    0.59322
+   ],
+   [
+    "library/pathlib#059",
+    0.59307
+   ]
+  ],
+  "fused": [
+   [
+    "tutorial/venv#000",
+    0.03279
+   ],
+   [
+    "howto/logging#030",
+    0.03102
+   ],
+   [
+    "howto/argparse#022",
+    0.03083
+   ],
+   [
+    "tutorial/modules#007",
+    0.01613
+   ],
+   [
+    "library/pathlib#038",
+    0.01587
+   ],
+   [
+    "tutorial/stdlib2#006",
+    0.01562
+   ],
+   [
+    "howto/unicode#000",
+    0.01562
+   ],
+   [
+    "tutorial/stdlib2#000",
+    0.01538
+   ],
+   [
+    "tutorial/stdlib2#008",
+    0.01538
+   ],
+   [
+    "tutorial/controlflow#031",
+    0.01515
+   ],
+   [
+    "tutorial/venv#004",
+    0.01493
+   ],
+   [
+    "howto/argparse#029",
+    0.01493
+   ],
+   [
+    "howto/enum#006",
+    0.01471
+   ],
+   [
+    "tutorial/classes#016",
+    0.01449
+   ],
+   [
+    "library/itertools#017",
+    0.01449
+   ],
+   [
+    "tutorial/introduction#017",
+    0.01429
+   ],
+   [
+    "tutorial/datastructures#028",
+    0.01429
+   ],
+   [
+    "howto/argparse#024",
+    0.01408
+   ],
+   [
+    "howto/argparse#026",
+    0.01408
+   ],
+   [
+    "library/pathlib#060",
+    0.01389
+   ]
+  ],
+  "reranked": [
+   [
+    "tutorial/venv#000",
+    -2.51794
+   ],
+   [
+    "howto/argparse#022",
+    -3.86956
+   ],
+   [
+    "howto/argparse#026",
+    -5.4298
+   ],
+   [
+    "howto/logging#030",
+    -6.52859
+   ],
+   [
+    "tutorial/modules#007",
+    -7.23387
+   ],
+   [
+    "howto/argparse#024",
+    -7.4051
+   ],
+   [
+    "library/pathlib#038",
+    -8.63369
+   ],
+   [
+    "tutorial/classes#016",
+    -9.23471
+   ],
+   [
+    "tutorial/introduction#017",
+    -9.26044
+   ],
+   [
+    "tutorial/stdlib2#008",
+    -9.32484
+   ],
+   [
+    "tutorial/stdlib2#000",
+    -9.34543
+   ],
+   [
+    "howto/unicode#000",
+    -9.45793
+   ],
+   [
+    "howto/argparse#029",
+    -9.49494
+   ],
+   [
+    "tutorial/venv#004",
+    -9.51042
+   ],
+   [
+    "howto/enum#006",
+    -9.68289
+   ],
+   [
+    "tutorial/controlflow#031",
+    -9.84348
+   ],
+   [
+    "tutorial/stdlib2#006",
+    -9.89774
+   ],
+   [
+    "library/itertools#017",
+    -10.28338
+   ],
+   [
+    "tutorial/datastructures#028",
+    -10.7207
+   ],
+   [
+    "library/pathlib#060",
+    -10.81163
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 7.42,
+  "dense": 61.64,
+  "fuse": 0.16,
+  "rerank": 4626.38,
+  "total": 4691.2
+ }
+}

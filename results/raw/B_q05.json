@@ -1,0 +1,432 @@
+{
+ "system": "B",
+ "id": "q05",
+ "question": "What is the default max_workers of ThreadPoolExecutor in Python 3.13?",
+ "run_at": "2026-12-16T03:28:07",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/concurrent.futures#006",
+   "score": 6.24313,
+   "sections": [
+    "concurrent.futures.ThreadPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+  },
+  {
+   "rank": 2,
+   "id": "library/concurrent.futures#011",
+   "score": 4.81705,
+   "sections": [
+    "concurrent.futures.ProcessPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+  },
+  {
+   "rank": 3,
+   "id": "library/concurrent.futures#005",
+   "score": 4.53333,
+   "sections": [
+    "concurrent.futures.ThreadPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+  },
+  {
+   "rank": 4,
+   "id": "library/concurrent.futures#010",
+   "score": 4.40617,
+   "sections": [
+    "concurrent.futures.ProcessPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+  },
+  {
+   "rank": 5,
+   "id": "library/concurrent.futures#009",
+   "score": 3.72311,
+   "sections": [
+    "concurrent.futures.ProcessPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+  }
+ ],
+ "answer": "In Python 3.13 the ThreadPoolExecutor defaults `max_workers` to  \n\n```python\nmin(32, (os.process_cpu_count() or 1) + 4)\n```  \n\ni.e., the smaller of 32 or the number of CPU cores reported by `os.process_cpu_count()` plus 4 [1].",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  5860.94,
+  7724.87,
+  7528.33,
+  5618.08,
+  5381.02
+ ],
+ "generation_s": 1.192,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1628,
+  "completion_tokens": 149,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "79",
+  "x-ratelimit-remaining-tokens": "6150",
+  "x-ratelimit-reset-requests": "5h2m24s",
+  "x-ratelimit-reset-tokens": "13.875s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "library/concurrent.futures#006",
+    26.80586
+   ],
+   [
+    "library/concurrent.futures#005",
+    22.35686
+   ],
+   [
+    "library/concurrent.futures#004",
+    17.96855
+   ],
+   [
+    "library/concurrent.futures#007",
+    16.03921
+   ],
+   [
+    "library/concurrent.futures#009",
+    14.80228
+   ],
+   [
+    "library/concurrent.futures#011",
+    13.59122
+   ],
+   [
+    "library/pathlib#043",
+    12.74551
+   ],
+   [
+    "library/pathlib#053",
+    11.84715
+   ],
+   [
+    "library/dataclasses#003",
+    11.40562
+   ],
+   [
+    "library/concurrent.futures#001",
+    11.22105
+   ],
+   [
+    "library/concurrent.futures#003",
+    11.19237
+   ],
+   [
+    "library/pathlib#032",
+    10.91258
+   ],
+   [
+    "tutorial/interpreter#003",
+    10.83833
+   ],
+   [
+    "library/pathlib#016",
+    10.20411
+   ],
+   [
+    "library/concurrent.futures#018",
+    10.1499
+   ],
+   [
+    "library/pathlib#050",
+    10.08166
+   ],
+   [
+    "library/concurrent.futures#002",
+    9.43795
+   ],
+   [
+    "library/dataclasses#008",
+    9.39675
+   ],
+   [
+    "tutorial/interpreter#004",
+    9.3472
+   ],
+   [
+    "library/pathlib#002",
+    9.25294
+   ]
+  ],
+  "dense": [
+   [
+    "library/concurrent.futures#006",
+    0.86056
+   ],
+   [
+    "library/concurrent.futures#009",
+    0.83149
+   ],
+   [
+    "library/concurrent.futures#005",
+    0.8289
+   ],
+   [
+    "library/concurrent.futures#010",
+    0.8049
+   ],
+   [
+    "library/concurrent.futures#011",
+    0.79573
+   ],
+   [
+    "library/concurrent.futures#004",
+    0.75429
+   ],
+   [
+    "library/concurrent.futures#007",
+    0.73872
+   ],
+   [
+    "library/concurrent.futures#008",
+    0.73649
+   ],
+   [
+    "library/concurrent.futures#012",
+    0.72044
+   ],
+   [
+    "library/concurrent.futures#002",
+    0.7028
+   ],
+   [
+    "library/concurrent.futures#019",
+    0.69684
+   ],
+   [
+    "tutorial/stdlib2#005",
+    0.66385
+   ],
+   [
+    "tutorial/stdlib2#006",
+    0.6539
+   ],
+   [
+    "library/concurrent.futures#001",
+    0.64899
+   ],
+   [
+    "howto/functional#028",
+    0.64293
+   ],
+   [
+    "library/concurrent.futures#000",
+    0.64234
+   ],
+   [
+    "howto/functional#029",
+    0.63986
+   ],
+   [
+    "library/itertools#025",
+    0.63431
+   ],
+   [
+    "howto/functional#020",
+    0.63202
+   ],
+   [
+    "library/concurrent.futures#018",
+    0.62898
+   ]
+  ],
+  "fused": [
+   [
+    "library/concurrent.futures#006",
+    0.03279
+   ],
+   [
+    "library/concurrent.futures#005",
+    0.032
+   ],
+   [
+    "library/concurrent.futures#009",
+    0.03151
+   ],
+   [
+    "library/concurrent.futures#004",
+    0.03102
+   ],
+   [
+    "library/concurrent.futures#007",
+    0.03055
+   ],
+   [
+    "library/concurrent.futures#011",
+    0.03054
+   ],
+   [
+    "library/concurrent.futures#001",
+    0.0278
+   ],
+   [
+    "library/concurrent.futures#002",
+    0.02727
+   ],
+   [
+    "library/concurrent.futures#018",
+    0.02583
+   ],
+   [
+    "library/concurrent.futures#010",
+    0.01562
+   ],
+   [
+    "library/pathlib#043",
+    0.01493
+   ],
+   [
+    "library/pathlib#053",
+    0.01471
+   ],
+   [
+    "library/concurrent.futures#008",
+    0.01471
+   ],
+   [
+    "library/dataclasses#003",
+    0.01449
+   ],
+   [
+    "library/concurrent.futures#012",
+    0.01449
+   ],
+   [
+    "library/concurrent.futures#003",
+    0.01408
+   ],
+   [
+    "library/concurrent.futures#019",
+    0.01408
+   ],
+   [
+    "tutorial/stdlib2#005",
+    0.01389
+   ],
+   [
+    "library/pathlib#032",
+    0.01389
+   ],
+   [
+    "tutorial/interpreter#003",
+    0.0137
+   ]
+  ],
+  "reranked": [
+   [
+    "library/concurrent.futures#006",
+    6.24313
+   ],
+   [
+    "library/concurrent.futures#011",
+    4.81705
+   ],
+   [
+    "library/concurrent.futures#005",
+    4.53333
+   ],
+   [
+    "library/concurrent.futures#010",
+    4.40617
+   ],
+   [
+    "library/concurrent.futures#009",
+    3.72311
+   ],
+   [
+    "library/concurrent.futures#004",
+    2.51711
+   ],
+   [
+    "library/concurrent.futures#001",
+    -0.8105
+   ],
+   [
+    "library/concurrent.futures#002",
+    -1.20877
+   ],
+   [
+    "library/concurrent.futures#007",
+    -1.48498
+   ],
+   [
+    "library/concurrent.futures#008",
+    -1.9126
+   ],
+   [
+    "library/concurrent.futures#019",
+    -2.72823
+   ],
+   [
+    "tutorial/interpreter#003",
+    -3.77472
+   ],
+   [
+    "library/concurrent.futures#003",
+    -4.08615
+   ],
+   [
+    "library/concurrent.futures#018",
+    -5.63444
+   ],
+   [
+    "library/dataclasses#003",
+    -5.96382
+   ],
+   [
+    "library/concurrent.futures#012",
+    -7.74805
+   ],
+   [
+    "library/pathlib#032",
+    -8.2906
+   ],
+   [
+    "tutorial/stdlib2#005",
+    -8.70862
+   ],
+   [
+    "library/pathlib#053",
+    -9.16205
+   ],
+   [
+    "library/pathlib#043",
+    -9.84663
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 6.09,
+  "dense": 66.61,
+  "fuse": 0.11,
+  "rerank": 5311.01,
+  "total": 5380.93
+ }
+}

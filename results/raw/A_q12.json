@@ -1,0 +1,91 @@
+{
+ "system": "A",
+ "id": "q12",
+ "question": "What is the default value of reuse_port in socket.create_server?",
+ "run_at": "2026-12-16T03:25:23",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/dataclasses#008",
+   "score": 0.67996,
+   "sections": [
+    "dataclasses.dataclass"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#dataclasses.dataclass"
+  },
+  {
+   "rank": 2,
+   "id": "tutorial/stdlib2#009",
+   "score": 0.66274,
+   "sections": [
+    "weak-references"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/stdlib2.html#weak-references"
+  },
+  {
+   "rank": 3,
+   "id": "library/dataclasses#007",
+   "score": 0.64823,
+   "sections": [
+    "dataclasses.dataclass"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#dataclasses.dataclass"
+  },
+  {
+   "rank": 4,
+   "id": "library/dataclasses#027",
+   "score": 0.64813,
+   "sections": [
+    "default-factory-functions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#default-factory-functions"
+  },
+  {
+   "rank": 5,
+   "id": "library/dataclasses#029",
+   "score": 0.64745,
+   "sections": [
+    "mutable-default-values"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#mutable-default-values"
+  }
+ ],
+ "answer": "The provided context does not contain enough information to answer this question.",
+ "insufficient": true,
+ "cited_passages": [],
+ "cited_sources": [],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  76.16,
+  59.64,
+  53.51,
+  46.41,
+  55.74
+ ],
+ "generation_s": 0.832,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1483,
+  "completion_tokens": 39,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "84",
+  "x-ratelimit-remaining-tokens": "6419",
+  "x-ratelimit-reset-requests": "3h50m24s",
+  "x-ratelimit-reset-tokens": "11.857s"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "system": "A",
+ "id": "q11",
+ "question": "Which argument of pandas.read_csv sets the data type of a column?",
+ "run_at": "2026-12-16T03:25:00",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/csv#001",
+   "score": 0.75868,
+   "sections": [
+    "module-contents",
+    "csv.reader"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#module-contents"
+  },
+  {
+   "rank": 2,
+   "id": "library/csv#013",
+   "score": 0.73746,
+   "sections": [
+    "csv.QUOTE_STRINGS",
+    "module-contents",
+    "csv.Error",
+    "dialects-and-formatting-parameters"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.QUOTE_STRINGS"
+  },
+  {
+   "rank": 3,
+   "id": "library/csv#003",
+   "score": 0.73132,
+   "sections": [
+    "csv.writer"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.writer"
+  },
+  {
+   "rank": 4,
+   "id": "library/csv#017",
+   "score": 0.72967,
+   "sections": [
+    "csv.csvreader.line_num",
+    "reader-objects",
+    "csv.DictReader.fieldnames",
+    "writer-objects",
+    "csv.csvwriter.writerow"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.csvreader.line_num"
+  },
+  {
+   "rank": 5,
+   "id": "library/csv#006",
+   "score": 0.72496,
+   "sections": [
+    "csv.DictReader"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.DictReader"
+  }
+ ],
+ "answer": "The provided context does not contain enough information to answer this question.",
+ "insufficient": true,
+ "cited_passages": [],
+ "cited_sources": [],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  35.14,
+  36.58,
+  46.04,
+  46.29,
+  49.57
+ ],
+ "generation_s": 0.834,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1623,
+  "completion_tokens": 42,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "85",
+  "x-ratelimit-remaining-tokens": "5353",
+  "x-ratelimit-reset-requests": "3h36m0s",
+  "x-ratelimit-reset-tokens": "19.852s"
+ }
+}

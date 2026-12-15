@@ -1,0 +1,434 @@
+{
+ "system": "B",
+ "id": "q07",
+ "question": "Why doesn't adding one tenth three times give exactly three tenths?",
+ "run_at": "2026-12-16T03:29:12",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/floatingpoint#003",
+   "score": -6.21867,
+   "sections": [
+    "floating-point-arithmetic-issues-and-limitations"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations"
+  },
+  {
+   "rank": 2,
+   "id": "tutorial/floatingpoint#000",
+   "score": -8.79757,
+   "sections": [
+    "floating-point-arithmetic-issues-and-limitations"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations"
+  },
+  {
+   "rank": 3,
+   "id": "howto/regex#009",
+   "score": -8.84363,
+   "sections": [
+    "repeating-things"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#repeating-things"
+  },
+  {
+   "rank": 4,
+   "id": "howto/regex#008",
+   "score": -9.50961,
+   "sections": [
+    "repeating-things"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#repeating-things"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/floatingpoint#002",
+   "score": -10.18824,
+   "sections": [
+    "floating-point-arithmetic-issues-and-limitations"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations"
+  }
+ ],
+ "answer": "Because the decimal fraction 0.1 cannot be represented exactly as a binary floating‑point number, each literal 0.1 is stored as a nearby binary approximation. Adding three of those approximations yields a value that is close to, but not exactly, the binary representation of 0.3, so the equality test fails【1†L9-L13】【2†L13-L20】.",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+  "https://docs.python.org/release/3.13.18/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  5461.01,
+  5645.72,
+  6073.88,
+  5503.2,
+  5673.18
+ ],
+ "generation_s": 1.078,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1815,
+  "completion_tokens": 110,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "77",
+  "x-ratelimit-remaining-tokens": "6087",
+  "x-ratelimit-reset-requests": "5h31m12s",
+  "x-ratelimit-reset-tokens": "14.347s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "tutorial/floatingpoint#003",
+    18.23706
+   ],
+   [
+    "howto/regex#009",
+    16.64488
+   ],
+   [
+    "howto/enum#006",
+    14.08672
+   ],
+   [
+    "howto/regex#036",
+    13.9706
+   ],
+   [
+    "howto/regex#006",
+    13.95834
+   ],
+   [
+    "howto/regex#008",
+    12.1947
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#020",
+    11.33378
+   ],
+   [
+    "library/csv#020",
+    10.86893
+   ],
+   [
+    "howto/unicode#004",
+    10.8585
+   ],
+   [
+    "tutorial/introduction#004",
+    10.85145
+   ],
+   [
+    "tutorial/controlflow#033",
+    10.75536
+   ],
+   [
+    "tutorial/stdlib#001",
+    10.44093
+   ],
+   [
+    "howto/descriptor#009",
+    9.95142
+   ],
+   [
+    "howto/regex#037",
+    9.94585
+   ],
+   [
+    "tutorial/interpreter#003",
+    9.15154
+   ],
+   [
+    "library/contextlib#001",
+    8.96411
+   ],
+   [
+    "tutorial/controlflow#021",
+    8.8579
+   ],
+   [
+    "tutorial/introduction#005",
+    8.57166
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#010",
+    8.43884
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#017",
+    7.83818
+   ]
+  ],
+  "dense": [
+   [
+    "tutorial/floatingpoint#000",
+    0.70111
+   ],
+   [
+    "tutorial/floatingpoint#003",
+    0.68947
+   ],
+   [
+    "tutorial/floatingpoint#002",
+    0.67246
+   ],
+   [
+    "tutorial/floatingpoint#004",
+    0.66771
+   ],
+   [
+    "tutorial/floatingpoint#005",
+    0.66106
+   ],
+   [
+    "tutorial/floatingpoint#008",
+    0.65585
+   ],
+   [
+    "tutorial/introduction#006",
+    0.65358
+   ],
+   [
+    "tutorial/floatingpoint#011",
+    0.65234
+   ],
+   [
+    "tutorial/stdlib2#014",
+    0.65228
+   ],
+   [
+    "tutorial/introduction#002",
+    0.64911
+   ],
+   [
+    "howto/regex#009",
+    0.64788
+   ],
+   [
+    "tutorial/floatingpoint#007",
+    0.64778
+   ],
+   [
+    "tutorial/floatingpoint#001",
+    0.64687
+   ],
+   [
+    "tutorial/floatingpoint#012",
+    0.63931
+   ],
+   [
+    "tutorial/introduction#001",
+    0.63882
+   ],
+   [
+    "tutorial/introduction#016",
+    0.63701
+   ],
+   [
+    "tutorial/floatingpoint#009",
+    0.63504
+   ],
+   [
+    "howto/regex#008",
+    0.63351
+   ],
+   [
+    "tutorial/floatingpoint#006",
+    0.63238
+   ],
+   [
+    "tutorial/stdlib2#013",
+    0.6303
+   ]
+  ],
+  "fused": [
+   [
+    "tutorial/floatingpoint#003",
+    0.03252
+   ],
+   [
+    "howto/regex#009",
+    0.03021
+   ],
+   [
+    "howto/regex#008",
+    0.02797
+   ],
+   [
+    "tutorial/floatingpoint#000",
+    0.01639
+   ],
+   [
+    "tutorial/floatingpoint#002",
+    0.01587
+   ],
+   [
+    "howto/enum#006",
+    0.01587
+   ],
+   [
+    "tutorial/floatingpoint#004",
+    0.01562
+   ],
+   [
+    "howto/regex#036",
+    0.01562
+   ],
+   [
+    "tutorial/floatingpoint#005",
+    0.01538
+   ],
+   [
+    "howto/regex#006",
+    0.01538
+   ],
+   [
+    "tutorial/floatingpoint#008",
+    0.01515
+   ],
+   [
+    "tutorial/introduction#006",
+    0.01493
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#020",
+    0.01493
+   ],
+   [
+    "tutorial/floatingpoint#011",
+    0.01471
+   ],
+   [
+    "library/csv#020",
+    0.01471
+   ],
+   [
+    "tutorial/stdlib2#014",
+    0.01449
+   ],
+   [
+    "howto/unicode#004",
+    0.01449
+   ],
+   [
+    "tutorial/introduction#002",
+    0.01429
+   ],
+   [
+    "tutorial/introduction#004",
+    0.01429
+   ],
+   [
+    "tutorial/controlflow#033",
+    0.01408
+   ]
+  ],
+  "reranked": [
+   [
+    "tutorial/floatingpoint#003",
+    -6.21867
+   ],
+   [
+    "tutorial/floatingpoint#000",
+    -8.79757
+   ],
+   [
+    "howto/regex#009",
+    -8.84363
+   ],
+   [
+    "howto/regex#008",
+    -9.50961
+   ],
+   [
+    "tutorial/floatingpoint#002",
+    -10.18824
+   ],
+   [
+    "howto/regex#006",
+    -10.43061
+   ],
+   [
+    "howto/enum#006",
+    -10.5863
+   ],
+   [
+    "tutorial/introduction#006",
+    -10.67842
+   ],
+   [
+    "howto/regex#036",
+    -10.72362
+   ],
+   [
+    "tutorial/floatingpoint#005",
+    -10.85586
+   ],
+   [
+    "tutorial/stdlib2#014",
+    -10.89133
+   ],
+   [
+    "howto/a-conceptual-overview-of-asyncio#020",
+    -10.95249
+   ],
+   [
+    "howto/unicode#004",
+    -10.98864
+   ],
+   [
+    "tutorial/introduction#004",
+    -11.05878
+   ],
+   [
+    "tutorial/introduction#002",
+    -11.13819
+   ],
+   [
+    "tutorial/floatingpoint#011",
+    -11.15036
+   ],
+   [
+    "tutorial/floatingpoint#008",
+    -11.16395
+   ],
+   [
+    "tutorial/floatingpoint#004",
+    -11.23742
+   ],
+   [
+    "tutorial/controlflow#033",
+    -11.27496
+   ],
+   [
+    "library/csv#020",
+    -11.38401
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 8.25,
+  "dense": 55.52,
+  "fuse": 0.13,
+  "rerank": 5614.9,
+  "total": 5673.05
+ }
+}

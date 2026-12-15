@@ -1,0 +1,97 @@
+{
+ "system": "A",
+ "id": "q03",
+ "question": "How does the re.VERBOSE flag treat whitespace in a pattern?",
+ "run_at": "2026-12-16T03:21:55",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "howto/regex#052",
+   "score": 0.82201,
+   "sections": [
+    "using-re-verbose"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#using-re-verbose"
+  },
+  {
+   "rank": 2,
+   "id": "howto/regex#021",
+   "score": 0.75992,
+   "sections": [
+    "compilation-flags"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+  },
+  {
+   "rank": 3,
+   "id": "howto/regex#022",
+   "score": 0.75835,
+   "sections": [
+    "compilation-flags"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+  },
+  {
+   "rank": 4,
+   "id": "howto/regex#018",
+   "score": 0.75448,
+   "sections": [
+    "compilation-flags"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+  },
+  {
+   "rank": 5,
+   "id": "howto/regex#042",
+   "score": 0.70781,
+   "sections": [
+    "search-and-replace"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#search-and-replace"
+  }
+ ],
+ "answer": "The re.VERBOSE flag causes any whitespace that is not inside a character class ( […] ) and not escaped with a backslash to be ignored when the pattern is compiled, allowing the expression to be spaced and indented for readability【1†L9-L12】【2†L13-L16】.",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/howto/regex.html#using-re-verbose",
+  "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  48.06,
+  81.28,
+  76.89,
+  53.61,
+  54.46
+ ],
+ "generation_s": 1.445,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1754,
+  "completion_tokens": 97,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "93",
+  "x-ratelimit-remaining-tokens": "6148",
+  "x-ratelimit-reset-requests": "1h40m48s",
+  "x-ratelimit-reset-tokens": "13.89s"
+ }
+}

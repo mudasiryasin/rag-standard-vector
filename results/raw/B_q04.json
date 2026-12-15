@@ -1,0 +1,439 @@
+{
+ "system": "B",
+ "id": "q04",
+ "question": "What does Path.mkdir do if the directory already exists and exist_ok is left at its default?",
+ "run_at": "2026-12-16T03:27:28",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/pathlib#049",
+   "score": 6.21831,
+   "sections": [
+    "pathlib.Path.touch",
+    "pathlib.Path.mkdir"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.touch"
+  },
+  {
+   "rank": 2,
+   "id": "library/pathlib#052",
+   "score": 4.55518,
+   "sections": [
+    "pathlib.Path.replace",
+    "pathlib.Path.unlink",
+    "pathlib.Path.rmdir"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.replace"
+  },
+  {
+   "rank": 3,
+   "id": "library/pathlib#034",
+   "score": -0.51637,
+   "sections": [
+    "pathlib.Path.lstat",
+    "pathlib.Path.exists",
+    "pathlib.Path.is_file"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.lstat"
+  },
+  {
+   "rank": 4,
+   "id": "library/pathlib#031",
+   "score": -0.58278,
+   "sections": [
+    "pathlib.Path.cwd",
+    "pathlib.Path.absolute",
+    "pathlib.Path.resolve"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.cwd"
+  },
+  {
+   "rank": 5,
+   "id": "library/pathlib#047",
+   "score": -0.60824,
+   "sections": [
+    "pathlib.Path.walk"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.walk"
+  }
+ ],
+ "answer": "`Path.mkdir` raises a `FileExistsError` when the target directory already exists, because the default value of `exist_ok` is False【1】.",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.touch"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4956.04,
+  5031.32,
+  5134.42,
+  5120.55,
+  5184.92
+ ],
+ "generation_s": 0.674,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1716,
+  "completion_tokens": 76,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "80",
+  "x-ratelimit-remaining-tokens": "6186",
+  "x-ratelimit-reset-requests": "4h48m0s",
+  "x-ratelimit-reset-tokens": "13.605s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "library/pathlib#049",
+    58.3167
+   ],
+   [
+    "library/pathlib#061",
+    26.95846
+   ],
+   [
+    "library/pathlib#034",
+    22.50775
+   ],
+   [
+    "library/pathlib#051",
+    22.47499
+   ],
+   [
+    "library/pathlib#045",
+    20.47149
+   ],
+   [
+    "library/pathlib#052",
+    20.11635
+   ],
+   [
+    "library/pathlib#031",
+    18.96156
+   ],
+   [
+    "library/pathlib#047",
+    18.73238
+   ],
+   [
+    "tutorial/modules#006",
+    18.31815
+   ],
+   [
+    "tutorial/venv#001",
+    18.28637
+   ],
+   [
+    "library/pathlib#046",
+    17.91316
+   ],
+   [
+    "library/pathlib#050",
+    17.43359
+   ],
+   [
+    "library/pathlib#041",
+    17.3543
+   ],
+   [
+    "library/pathlib#030",
+    17.01902
+   ],
+   [
+    "library/pathlib#058",
+    15.99403
+   ],
+   [
+    "library/pathlib#032",
+    15.92214
+   ],
+   [
+    "tutorial/stdlib#000",
+    15.46298
+   ],
+   [
+    "library/pathlib#035",
+    15.32954
+   ],
+   [
+    "library/pathlib#036",
+    15.2907
+   ],
+   [
+    "library/pathlib#044",
+    15.13575
+   ]
+  ],
+  "dense": [
+   [
+    "library/pathlib#049",
+    0.80618
+   ],
+   [
+    "library/pathlib#052",
+    0.7472
+   ],
+   [
+    "library/pathlib#059",
+    0.72574
+   ],
+   [
+    "library/pathlib#007",
+    0.72352
+   ],
+   [
+    "library/pathlib#002",
+    0.71827
+   ],
+   [
+    "library/pathlib#004",
+    0.71018
+   ],
+   [
+    "library/pathlib#062",
+    0.70795
+   ],
+   [
+    "library/pathlib#015",
+    0.69929
+   ],
+   [
+    "library/pathlib#034",
+    0.69688
+   ],
+   [
+    "library/pathlib#046",
+    0.69615
+   ],
+   [
+    "library/pathlib#031",
+    0.69545
+   ],
+   [
+    "library/pathlib#061",
+    0.69325
+   ],
+   [
+    "library/pathlib#047",
+    0.68971
+   ],
+   [
+    "library/pathlib#048",
+    0.67931
+   ],
+   [
+    "library/pathlib#035",
+    0.67205
+   ],
+   [
+    "library/pathlib#013",
+    0.66999
+   ],
+   [
+    "library/pathlib#058",
+    0.66906
+   ],
+   [
+    "library/pathlib#033",
+    0.66842
+   ],
+   [
+    "library/pathlib#003",
+    0.6666
+   ],
+   [
+    "tutorial/modules#015",
+    0.66264
+   ]
+  ],
+  "fused": [
+   [
+    "library/pathlib#049",
+    0.03279
+   ],
+   [
+    "library/pathlib#052",
+    0.03128
+   ],
+   [
+    "library/pathlib#034",
+    0.03037
+   ],
+   [
+    "library/pathlib#061",
+    0.03002
+   ],
+   [
+    "library/pathlib#031",
+    0.02901
+   ],
+   [
+    "library/pathlib#047",
+    0.0284
+   ],
+   [
+    "library/pathlib#046",
+    0.02837
+   ],
+   [
+    "library/pathlib#058",
+    0.02632
+   ],
+   [
+    "library/pathlib#035",
+    0.02615
+   ],
+   [
+    "library/pathlib#059",
+    0.01587
+   ],
+   [
+    "library/pathlib#007",
+    0.01562
+   ],
+   [
+    "library/pathlib#051",
+    0.01562
+   ],
+   [
+    "library/pathlib#002",
+    0.01538
+   ],
+   [
+    "library/pathlib#045",
+    0.01538
+   ],
+   [
+    "library/pathlib#004",
+    0.01515
+   ],
+   [
+    "library/pathlib#062",
+    0.01493
+   ],
+   [
+    "library/pathlib#015",
+    0.01471
+   ],
+   [
+    "tutorial/modules#006",
+    0.01449
+   ],
+   [
+    "tutorial/venv#001",
+    0.01429
+   ],
+   [
+    "library/pathlib#050",
+    0.01389
+   ]
+  ],
+  "reranked": [
+   [
+    "library/pathlib#049",
+    6.21831
+   ],
+   [
+    "library/pathlib#052",
+    4.55518
+   ],
+   [
+    "library/pathlib#034",
+    -0.51637
+   ],
+   [
+    "library/pathlib#031",
+    -0.58278
+   ],
+   [
+    "library/pathlib#047",
+    -0.60824
+   ],
+   [
+    "library/pathlib#035",
+    -1.00413
+   ],
+   [
+    "library/pathlib#061",
+    -1.07899
+   ],
+   [
+    "library/pathlib#051",
+    -2.18073
+   ],
+   [
+    "library/pathlib#046",
+    -2.28635
+   ],
+   [
+    "library/pathlib#045",
+    -3.55745
+   ],
+   [
+    "library/pathlib#050",
+    -3.64247
+   ],
+   [
+    "library/pathlib#059",
+    -3.73754
+   ],
+   [
+    "tutorial/modules#006",
+    -5.2909
+   ],
+   [
+    "library/pathlib#002",
+    -5.55092
+   ],
+   [
+    "library/pathlib#058",
+    -6.03369
+   ],
+   [
+    "library/pathlib#062",
+    -6.76214
+   ],
+   [
+    "tutorial/venv#001",
+    -7.12804
+   ],
+   [
+    "library/pathlib#007",
+    -7.99543
+   ],
+   [
+    "library/pathlib#004",
+    -8.72933
+   ],
+   [
+    "library/pathlib#015",
+    -9.61514
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 8.6,
+  "dense": 62.82,
+  "fuse": 0.11,
+  "rerank": 5119.0,
+  "total": 5184.79
+ }
+}

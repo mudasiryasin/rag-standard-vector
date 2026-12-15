@@ -1,0 +1,435 @@
+{
+ "system": "B",
+ "id": "q01",
+ "question": "What happens when functools.lru_cache is used with maxsize=None?",
+ "run_at": "2026-12-16T03:25:58",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/functools#005",
+   "score": 7.08025,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 2,
+   "id": "library/functools#004",
+   "score": 6.3609,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 3,
+   "id": "library/functools#008",
+   "score": 5.62637,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 4,
+   "id": "library/functools#000",
+   "score": 4.49758,
+   "sections": [
+    "module-functools",
+    "functools.cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#module-functools"
+  },
+  {
+   "rank": 5,
+   "id": "library/collections#043",
+   "score": 4.02161,
+   "sections": [
+    "ordereddict-examples-and-recipes"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/collections.html#ordereddict-examples-and-recipes"
+  }
+ ],
+ "answer": "When `maxsize` is set to `None`, the LRU eviction mechanism is turned off, so the cache never discards entries and can grow without bound [1][2].",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache",
+  "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4160.44,
+  4200.61,
+  4146.24,
+  4225.63,
+  4192.93
+ ],
+ "generation_s": 1.044,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1741,
+  "completion_tokens": 72,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "83",
+  "x-ratelimit-remaining-tokens": "6037",
+  "x-ratelimit-reset-requests": "4h4m48s",
+  "x-ratelimit-reset-tokens": "14.722s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "library/functools#004",
+    34.52528
+   ],
+   [
+    "library/functools#008",
+    25.61255
+   ],
+   [
+    "library/functools#005",
+    24.21005
+   ],
+   [
+    "library/functools#007",
+    24.19893
+   ],
+   [
+    "library/collections#043",
+    20.48081
+   ],
+   [
+    "library/functools#000",
+    20.32142
+   ],
+   [
+    "library/functools#006",
+    18.03995
+   ],
+   [
+    "library/collections#042",
+    17.67508
+   ],
+   [
+    "howto/descriptor#007",
+    13.71781
+   ],
+   [
+    "howto/descriptor#011",
+    13.5209
+   ],
+   [
+    "library/functools#014",
+    12.49689
+   ],
+   [
+    "library/functools#021",
+    12.38194
+   ],
+   [
+    "library/functools#002",
+    11.92892
+   ],
+   [
+    "library/functools#020",
+    11.8741
+   ],
+   [
+    "howto/functional#040",
+    11.53461
+   ],
+   [
+    "howto/logging#025",
+    11.14022
+   ],
+   [
+    "library/functools#017",
+    10.91597
+   ],
+   [
+    "library/json#010",
+    10.53019
+   ],
+   [
+    "library/functools#011",
+    10.47653
+   ],
+   [
+    "howto/functional#039",
+    10.40888
+   ]
+  ],
+  "dense": [
+   [
+    "library/functools#005",
+    0.85408
+   ],
+   [
+    "library/functools#004",
+    0.84667
+   ],
+   [
+    "library/functools#008",
+    0.83343
+   ],
+   [
+    "library/functools#007",
+    0.81696
+   ],
+   [
+    "library/functools#006",
+    0.81076
+   ],
+   [
+    "library/collections#044",
+    0.79444
+   ],
+   [
+    "library/collections#043",
+    0.79153
+   ],
+   [
+    "library/functools#000",
+    0.74477
+   ],
+   [
+    "library/functools#002",
+    0.72219
+   ],
+   [
+    "library/functools#003",
+    0.72054
+   ],
+   [
+    "library/collections#045",
+    0.71708
+   ],
+   [
+    "library/functools#001",
+    0.69004
+   ],
+   [
+    "library/functools#010",
+    0.68335
+   ],
+   [
+    "howto/descriptor#011",
+    0.67849
+   ],
+   [
+    "library/functools#009",
+    0.67517
+   ],
+   [
+    "library/concurrent.futures#009",
+    0.67118
+   ],
+   [
+    "library/concurrent.futures#010",
+    0.67005
+   ],
+   [
+    "tutorial/modules#012",
+    0.66507
+   ],
+   [
+    "howto/functional#039",
+    0.66222
+   ],
+   [
+    "howto/descriptor#002",
+    0.65961
+   ]
+  ],
+  "fused": [
+   [
+    "library/functools#004",
+    0.03252
+   ],
+   [
+    "library/functools#005",
+    0.03227
+   ],
+   [
+    "library/functools#008",
+    0.032
+   ],
+   [
+    "library/functools#007",
+    0.03125
+   ],
+   [
+    "library/functools#006",
+    0.03031
+   ],
+   [
+    "library/collections#043",
+    0.03031
+   ],
+   [
+    "library/functools#000",
+    0.02986
+   ],
+   [
+    "library/functools#002",
+    0.02819
+   ],
+   [
+    "howto/descriptor#011",
+    0.0278
+   ],
+   [
+    "howto/functional#039",
+    0.02516
+   ],
+   [
+    "library/collections#044",
+    0.01515
+   ],
+   [
+    "library/collections#042",
+    0.01471
+   ],
+   [
+    "howto/descriptor#007",
+    0.01449
+   ],
+   [
+    "library/functools#003",
+    0.01429
+   ],
+   [
+    "library/functools#014",
+    0.01408
+   ],
+   [
+    "library/collections#045",
+    0.01408
+   ],
+   [
+    "library/functools#001",
+    0.01389
+   ],
+   [
+    "library/functools#021",
+    0.01389
+   ],
+   [
+    "library/functools#010",
+    0.0137
+   ],
+   [
+    "library/functools#020",
+    0.01351
+   ]
+  ],
+  "reranked": [
+   [
+    "library/functools#005",
+    7.08025
+   ],
+   [
+    "library/functools#004",
+    6.3609
+   ],
+   [
+    "library/functools#008",
+    5.62637
+   ],
+   [
+    "library/functools#000",
+    4.49758
+   ],
+   [
+    "library/collections#043",
+    4.02161
+   ],
+   [
+    "library/functools#007",
+    3.70784
+   ],
+   [
+    "library/functools#006",
+    3.56778
+   ],
+   [
+    "library/collections#044",
+    3.5122
+   ],
+   [
+    "library/functools#002",
+    1.02033
+   ],
+   [
+    "library/functools#003",
+    -0.30871
+   ],
+   [
+    "library/collections#045",
+    -0.36423
+   ],
+   [
+    "library/functools#001",
+    -1.91458
+   ],
+   [
+    "library/collections#042",
+    -2.05968
+   ],
+   [
+    "howto/descriptor#011",
+    -2.12962
+   ],
+   [
+    "howto/descriptor#007",
+    -3.32366
+   ],
+   [
+    "howto/functional#039",
+    -3.32737
+   ],
+   [
+    "library/functools#021",
+    -3.55459
+   ],
+   [
+    "library/functools#020",
+    -3.62332
+   ],
+   [
+    "library/functools#014",
+    -4.02919
+   ],
+   [
+    "library/functools#010",
+    -4.09308
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 5.99,
+  "dense": 50.63,
+  "fuse": 0.08,
+  "rerank": 4140.02,
+  "total": 4192.85
+ }
+}

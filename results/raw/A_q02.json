@@ -1,0 +1,99 @@
+{
+ "system": "A",
+ "id": "q02",
+ "question": "What does the strict parameter of itertools.batched do?",
+ "run_at": "2026-12-16T03:21:31",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/itertools#007",
+   "score": 0.8382,
+   "sections": [
+    "itertools.batched"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched"
+  },
+  {
+   "rank": 2,
+   "id": "library/itertools#008",
+   "score": 0.74802,
+   "sections": [
+    "itertools.batched",
+    "itertools.chain",
+    "itertools.chain.from_iterable"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched"
+  },
+  {
+   "rank": 3,
+   "id": "library/itertools#036",
+   "score": 0.74652,
+   "sections": [
+    "itertools-recipes"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools-recipes"
+  },
+  {
+   "rank": 4,
+   "id": "library/itertools#024",
+   "score": 0.74298,
+   "sections": [
+    "itertools.tee"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.tee"
+  },
+  {
+   "rank": 5,
+   "id": "library/itertools#032",
+   "score": 0.74183,
+   "sections": [
+    "itertools-recipes"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools-recipes"
+  }
+ ],
+ "answer": "The `strict` argument makes `batched` enforce that every yielded tuple has exactly `n` items; if the final batch would be shorter than `n`, `batched` raises a `ValueError` instead of returning a shorter tuple【1†L4-L7】【2†L2-L4】",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched",
+  "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  42.26,
+  42.03,
+  44.84,
+  69.09,
+  37.72
+ ],
+ "generation_s": 0.898,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1632,
+  "completion_tokens": 98,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "94",
+  "x-ratelimit-remaining-tokens": "5344",
+  "x-ratelimit-reset-requests": "1h26m24s",
+  "x-ratelimit-reset-tokens": "19.92s"
+ }
+}

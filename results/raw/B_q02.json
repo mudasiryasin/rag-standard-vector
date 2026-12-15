@@ -1,0 +1,434 @@
+{
+ "system": "B",
+ "id": "q02",
+ "question": "What does the strict parameter of itertools.batched do?",
+ "run_at": "2026-12-16T03:26:27",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/itertools#007",
+   "score": 5.62218,
+   "sections": [
+    "itertools.batched"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched"
+  },
+  {
+   "rank": 2,
+   "id": "library/itertools#008",
+   "score": 4.44703,
+   "sections": [
+    "itertools.batched",
+    "itertools.chain",
+    "itertools.chain.from_iterable"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched"
+  },
+  {
+   "rank": 3,
+   "id": "library/itertools#036",
+   "score": 2.95608,
+   "sections": [
+    "itertools-recipes"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools-recipes"
+  },
+  {
+   "rank": 4,
+   "id": "library/itertools#033",
+   "score": 1.23409,
+   "sections": [
+    "itertools-recipes"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#itertools-recipes"
+  },
+  {
+   "rank": 5,
+   "id": "library/itertools#001",
+   "score": 1.09655,
+   "sections": [
+    "module-itertools"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/itertools.html#module-itertools"
+  }
+ ],
+ "answer": "The `strict` parameter makes `batched` raise a `ValueError` when the last batch does not contain exactly `n` items; without `strict` the final batch may be shorter. [1]",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/itertools.html#itertools.batched"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4341.28,
+  4293.55,
+  4716.11,
+  5620.25,
+  4788.53
+ ],
+ "generation_s": 1.049,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1652,
+  "completion_tokens": 75,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "82",
+  "x-ratelimit-remaining-tokens": "6306",
+  "x-ratelimit-reset-requests": "4h19m12s",
+  "x-ratelimit-reset-tokens": "12.705s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "library/itertools#007",
+    29.31547
+   ],
+   [
+    "library/itertools#008",
+    20.48765
+   ],
+   [
+    "library/itertools#036",
+    17.30255
+   ],
+   [
+    "library/itertools#001",
+    10.77899
+   ],
+   [
+    "library/pathlib#032",
+    10.06944
+   ],
+   [
+    "library/itertools#032",
+    9.42136
+   ],
+   [
+    "library/itertools#033",
+    9.23708
+   ],
+   [
+    "howto/unicode#010",
+    8.09254
+   ],
+   [
+    "library/itertools#006",
+    7.04337
+   ],
+   [
+    "library/pathlib#031",
+    6.04833
+   ],
+   [
+    "howto/enum#031",
+    5.84873
+   ],
+   [
+    "howto/functional#031",
+    5.66591
+   ],
+   [
+    "howto/functional#032",
+    5.60324
+   ],
+   [
+    "library/itertools#026",
+    5.58338
+   ],
+   [
+    "howto/functional#027",
+    5.4296
+   ],
+   [
+    "howto/functional#026",
+    5.31202
+   ],
+   [
+    "howto/functional#028",
+    5.16096
+   ],
+   [
+    "library/itertools#022",
+    5.10202
+   ],
+   [
+    "howto/functional#029",
+    4.94821
+   ],
+   [
+    "howto/functional#033",
+    4.93135
+   ]
+  ],
+  "dense": [
+   [
+    "library/itertools#007",
+    0.8382
+   ],
+   [
+    "library/itertools#008",
+    0.74802
+   ],
+   [
+    "library/itertools#036",
+    0.74652
+   ],
+   [
+    "library/itertools#024",
+    0.74298
+   ],
+   [
+    "library/itertools#032",
+    0.74183
+   ],
+   [
+    "library/itertools#011",
+    0.74157
+   ],
+   [
+    "library/itertools#027",
+    0.73952
+   ],
+   [
+    "library/itertools#001",
+    0.73656
+   ],
+   [
+    "library/itertools#023",
+    0.73513
+   ],
+   [
+    "library/itertools#033",
+    0.72987
+   ],
+   [
+    "library/itertools#028",
+    0.72635
+   ],
+   [
+    "howto/functional#032",
+    0.72531
+   ],
+   [
+    "library/itertools#017",
+    0.72332
+   ],
+   [
+    "library/itertools#012",
+    0.72311
+   ],
+   [
+    "howto/functional#028",
+    0.72207
+   ],
+   [
+    "library/itertools#022",
+    0.71586
+   ],
+   [
+    "library/itertools#016",
+    0.71465
+   ],
+   [
+    "library/itertools#013",
+    0.71458
+   ],
+   [
+    "library/itertools#014",
+    0.71409
+   ],
+   [
+    "library/itertools#026",
+    0.7139
+   ]
+  ],
+  "fused": [
+   [
+    "library/itertools#007",
+    0.03279
+   ],
+   [
+    "library/itertools#008",
+    0.03226
+   ],
+   [
+    "library/itertools#036",
+    0.03175
+   ],
+   [
+    "library/itertools#032",
+    0.03054
+   ],
+   [
+    "library/itertools#001",
+    0.03033
+   ],
+   [
+    "library/itertools#033",
+    0.02921
+   ],
+   [
+    "howto/functional#032",
+    0.02759
+   ],
+   [
+    "howto/functional#028",
+    0.02632
+   ],
+   [
+    "library/itertools#026",
+    0.02601
+   ],
+   [
+    "library/itertools#022",
+    0.02598
+   ],
+   [
+    "library/itertools#024",
+    0.01562
+   ],
+   [
+    "library/pathlib#032",
+    0.01538
+   ],
+   [
+    "library/itertools#011",
+    0.01515
+   ],
+   [
+    "library/itertools#027",
+    0.01493
+   ],
+   [
+    "howto/unicode#010",
+    0.01471
+   ],
+   [
+    "library/itertools#006",
+    0.01449
+   ],
+   [
+    "library/itertools#023",
+    0.01449
+   ],
+   [
+    "library/pathlib#031",
+    0.01429
+   ],
+   [
+    "howto/enum#031",
+    0.01408
+   ],
+   [
+    "library/itertools#028",
+    0.01408
+   ]
+  ],
+  "reranked": [
+   [
+    "library/itertools#007",
+    5.62218
+   ],
+   [
+    "library/itertools#008",
+    4.44703
+   ],
+   [
+    "library/itertools#036",
+    2.95608
+   ],
+   [
+    "library/itertools#033",
+    1.23409
+   ],
+   [
+    "library/itertools#001",
+    1.09655
+   ],
+   [
+    "library/itertools#032",
+    0.76871
+   ],
+   [
+    "library/itertools#006",
+    -0.31839
+   ],
+   [
+    "howto/functional#032",
+    -1.1502
+   ],
+   [
+    "library/itertools#028",
+    -1.88839
+   ],
+   [
+    "library/itertools#011",
+    -1.9877
+   ],
+   [
+    "library/pathlib#032",
+    -2.12005
+   ],
+   [
+    "howto/functional#028",
+    -2.17553
+   ],
+   [
+    "library/itertools#022",
+    -2.3498
+   ],
+   [
+    "library/itertools#026",
+    -2.64977
+   ],
+   [
+    "library/itertools#027",
+    -3.01234
+   ],
+   [
+    "library/itertools#024",
+    -3.023
+   ],
+   [
+    "library/itertools#023",
+    -3.15567
+   ],
+   [
+    "howto/unicode#010",
+    -7.01102
+   ],
+   [
+    "library/pathlib#031",
+    -9.16118
+   ],
+   [
+    "howto/enum#031",
+    -10.80713
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 3.61,
+  "dense": 50.88,
+  "fuse": 0.11,
+  "rerank": 4734.84,
+  "total": 4788.45
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "system": "B",
+ "id": "q06",
+ "question": "Why does a list I set as a function's default argument still hold items from earlier calls?",
+ "run_at": "2026-12-16T03:28:38",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/controlflow#020",
+   "score": 0.35066,
+   "sections": [
+    "default-argument-values"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#default-argument-values"
+  },
+  {
+   "rank": 2,
+   "id": "library/dataclasses#027",
+   "score": -0.86182,
+   "sections": [
+    "default-factory-functions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#default-factory-functions"
+  },
+  {
+   "rank": 3,
+   "id": "tutorial/controlflow#031",
+   "score": -1.56004,
+   "sections": [
+    "unpacking-argument-lists"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#unpacking-argument-lists"
+  },
+  {
+   "rank": 4,
+   "id": "tutorial/classes#013",
+   "score": -2.59877,
+   "sections": [
+    "method-objects"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/classes.html#method-objects"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/controlflow#030",
+   "score": -2.92755,
+   "sections": [
+    "arbitrary-argument-lists"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#arbitrary-argument-lists"
+  }
+ ],
+ "answer": "Because default argument values are evaluated only once, when the function is defined. The same list object is then reused for every call that omits that argument, so items appended in one call remain in the list for later calls [1].",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#default-argument-values"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4870.23,
+  4855.91,
+  4867.27,
+  4946.38,
+  4901.77
+ ],
+ "generation_s": 1.305,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1300,
+  "completion_tokens": 69,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "78",
+  "x-ratelimit-remaining-tokens": "6585",
+  "x-ratelimit-reset-requests": "5h16m48s",
+  "x-ratelimit-reset-tokens": "10.612s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "howto/logging#006",
+    14.76011
+   ],
+   [
+    "tutorial/controlflow#020",
+    13.38642
+   ],
+   [
+    "library/functools#013",
+    12.54734
+   ],
+   [
+    "howto/logging#015",
+    12.37717
+   ],
+   [
+    "tutorial/introduction#016",
+    12.2922
+   ],
+   [
+    "howto/regex#017",
+    12.02401
+   ],
+   [
+    "howto/logging#005",
+    11.59624
+   ],
+   [
+    "tutorial/modules#009",
+    11.24454
+   ],
+   [
+    "library/collections#027",
+    10.93029
+   ],
+   [
+    "tutorial/classes#013",
+    10.86458
+   ],
+   [
+    "tutorial/controlflow#003",
+    10.68403
+   ],
+   [
+    "library/dataclasses#010",
+    10.60209
+   ],
+   [
+    "library/itertools#028",
+    10.52619
+   ],
+   [
+    "library/functools#004",
+    10.27794
+   ],
+   [
+    "library/json#017",
+    10.27745
+   ],
+   [
+    "tutorial/datastructures#000",
+    10.23959
+   ],
+   [
+    "howto/functional#042",
+    10.21911
+   ],
+   [
+    "library/functools#015",
+    10.15427
+   ],
+   [
+    "library/pathlib#046",
+    10.1206
+   ],
+   [
+    "library/functools#022",
+    9.96933
+   ]
+  ],
+  "dense": [
+   [
+    "tutorial/controlflow#020",
+    0.80407
+   ],
+   [
+    "tutorial/controlflow#030",
+    0.7513
+   ],
+   [
+    "library/collections#027",
+    0.75031
+   ],
+   [
+    "tutorial/controlflow#031",
+    0.74883
+   ],
+   [
+    "tutorial/controlflow#019",
+    0.74716
+   ],
+   [
+    "library/collections#028",
+    0.73039
+   ],
+   [
+    "tutorial/controlflow#022",
+    0.73008
+   ],
+   [
+    "tutorial/classes#013",
+    0.72411
+   ],
+   [
+    "library/dataclasses#027",
+    0.72351
+   ],
+   [
+    "howto/enum#016",
+    0.7212
+   ],
+   [
+    "tutorial/classes#012",
+    0.72007
+   ],
+   [
+    "tutorial/controlflow#003",
+    0.72001
+   ],
+   [
+    "tutorial/controlflow#023",
+    0.71915
+   ],
+   [
+    "library/functools#012",
+    0.71781
+   ],
+   [
+    "library/dataclasses#028",
+    0.71554
+   ],
+   [
+    "library/collections#026",
+    0.71541
+   ],
+   [
+    "library/functools#016",
+    0.71286
+   ],
+   [
+    "library/functools#013",
+    0.7114
+   ],
+   [
+    "howto/argparse#009",
+    0.71063
+   ],
+   [
+    "tutorial/controlflow#026",
+    0.70727
+   ]
+  ],
+  "fused": [
+   [
+    "tutorial/controlflow#020",
+    0.03252
+   ],
+   [
+    "library/collections#027",
+    0.03037
+   ],
+   [
+    "tutorial/classes#013",
+    0.02899
+   ],
+   [
+    "library/functools#013",
+    0.02869
+   ],
+   [
+    "tutorial/controlflow#003",
+    0.02797
+   ],
+   [
+    "howto/logging#006",
+    0.01639
+   ],
+   [
+    "tutorial/controlflow#030",
+    0.01613
+   ],
+   [
+    "tutorial/controlflow#031",
+    0.01562
+   ],
+   [
+    "howto/logging#015",
+    0.01562
+   ],
+   [
+    "tutorial/introduction#016",
+    0.01538
+   ],
+   [
+    "tutorial/controlflow#019",
+    0.01538
+   ],
+   [
+    "howto/regex#017",
+    0.01515
+   ],
+   [
+    "library/collections#028",
+    0.01515
+   ],
+   [
+    "tutorial/controlflow#022",
+    0.01493
+   ],
+   [
+    "howto/logging#005",
+    0.01493
+   ],
+   [
+    "tutorial/modules#009",
+    0.01471
+   ],
+   [
+    "library/dataclasses#027",
+    0.01449
+   ],
+   [
+    "howto/enum#016",
+    0.01429
+   ],
+   [
+    "tutorial/classes#012",
+    0.01408
+   ],
+   [
+    "library/dataclasses#010",
+    0.01389
+   ]
+  ],
+  "reranked": [
+   [
+    "tutorial/controlflow#020",
+    0.35066
+   ],
+   [
+    "library/dataclasses#027",
+    -0.86182
+   ],
+   [
+    "tutorial/controlflow#031",
+    -1.56004
+   ],
+   [
+    "tutorial/classes#013",
+    -2.59877
+   ],
+   [
+    "tutorial/controlflow#030",
+    -2.92755
+   ],
+   [
+    "tutorial/controlflow#019",
+    -3.74054
+   ],
+   [
+    "tutorial/controlflow#022",
+    -3.82384
+   ],
+   [
+    "library/functools#013",
+    -3.92291
+   ],
+   [
+    "tutorial/classes#012",
+    -4.85836
+   ],
+   [
+    "library/collections#027",
+    -4.90896
+   ],
+   [
+    "tutorial/controlflow#003",
+    -5.23904
+   ],
+   [
+    "library/collections#028",
+    -5.2835
+   ],
+   [
+    "howto/logging#006",
+    -6.06506
+   ],
+   [
+    "howto/regex#017",
+    -7.51282
+   ],
+   [
+    "howto/logging#005",
+    -8.00684
+   ],
+   [
+    "howto/enum#016",
+    -8.30388
+   ],
+   [
+    "howto/logging#015",
+    -8.36575
+   ],
+   [
+    "tutorial/modules#009",
+    -9.34101
+   ],
+   [
+    "tutorial/introduction#016",
+    -9.4263
+   ],
+   [
+    "library/dataclasses#010",
+    -9.50711
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 8.66,
+  "dense": 61.59,
+  "fuse": 0.11,
+  "rerank": 4837.53,
+  "total": 4901.65
+ }
+}

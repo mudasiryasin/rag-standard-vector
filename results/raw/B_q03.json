@@ -1,0 +1,436 @@
+{
+ "system": "B",
+ "id": "q03",
+ "question": "How does the re.VERBOSE flag treat whitespace in a pattern?",
+ "run_at": "2026-12-16T03:26:57",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "howto/regex#052",
+   "score": 3.37181,
+   "sections": [
+    "using-re-verbose"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#using-re-verbose"
+  },
+  {
+   "rank": 2,
+   "id": "howto/regex#021",
+   "score": 1.74155,
+   "sections": [
+    "compilation-flags"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+  },
+  {
+   "rank": 3,
+   "id": "howto/regex#018",
+   "score": -0.17663,
+   "sections": [
+    "compilation-flags"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+  },
+  {
+   "rank": 4,
+   "id": "howto/regex#022",
+   "score": -0.50775,
+   "sections": [
+    "compilation-flags"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+  },
+  {
+   "rank": 5,
+   "id": "howto/regex#004",
+   "score": -0.84566,
+   "sections": [
+    "matching-characters"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/regex.html#matching-characters"
+  }
+ ],
+ "answer": "The re.VERBOSE (flag re.X) makes ordinary whitespace in the pattern be ignored, so you can space out and indent the expression for readability; the only exceptions are whitespace that appears inside a character class (e.g., [ a b ]) or whitespace that is escaped with a backslash, which are treated as literal characters [1][2][4].",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2,
+  4
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/howto/regex.html#using-re-verbose",
+  "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags",
+  "https://docs.python.org/release/3.13.18/howto/regex.html#compilation-flags"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4440.53,
+  5068.02,
+  5074.62,
+  4588.76,
+  4588.15
+ ],
+ "generation_s": 1.816,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1809,
+  "completion_tokens": 115,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "81",
+  "x-ratelimit-remaining-tokens": "6116",
+  "x-ratelimit-reset-requests": "4h33m36s",
+  "x-ratelimit-reset-tokens": "14.129s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "howto/regex#052",
+    33.08749
+   ],
+   [
+    "howto/regex#022",
+    24.56563
+   ],
+   [
+    "howto/regex#021",
+    24.03856
+   ],
+   [
+    "howto/regex#018",
+    21.26978
+   ],
+   [
+    "howto/regex#004",
+    17.29306
+   ],
+   [
+    "howto/unicode#019",
+    16.00635
+   ],
+   [
+    "howto/regex#044",
+    15.85723
+   ],
+   [
+    "howto/regex#043",
+    13.98751
+   ],
+   [
+    "howto/regex#053",
+    13.21482
+   ],
+   [
+    "howto/regex#038",
+    13.0033
+   ],
+   [
+    "howto/regex#024",
+    12.63301
+   ],
+   [
+    "howto/regex#025",
+    12.17431
+   ],
+   [
+    "howto/regex#046",
+    11.21752
+   ],
+   [
+    "howto/regex#019",
+    11.21625
+   ],
+   [
+    "howto/argparse#009",
+    11.0126
+   ],
+   [
+    "tutorial/stdlib#003",
+    10.91464
+   ],
+   [
+    "howto/regex#050",
+    10.85013
+   ],
+   [
+    "howto/regex#017",
+    10.7275
+   ],
+   [
+    "library/contextlib#021",
+    10.70937
+   ],
+   [
+    "howto/regex#045",
+    10.46337
+   ]
+  ],
+  "dense": [
+   [
+    "howto/regex#052",
+    0.82201
+   ],
+   [
+    "howto/regex#021",
+    0.75992
+   ],
+   [
+    "howto/regex#022",
+    0.75835
+   ],
+   [
+    "howto/regex#018",
+    0.75448
+   ],
+   [
+    "howto/regex#042",
+    0.70781
+   ],
+   [
+    "howto/enum#031",
+    0.70241
+   ],
+   [
+    "howto/regex#053",
+    0.70006
+   ],
+   [
+    "howto/regex#000",
+    0.69326
+   ],
+   [
+    "howto/enum#030",
+    0.69289
+   ],
+   [
+    "howto/regex#019",
+    0.6922
+   ],
+   [
+    "howto/regex#049",
+    0.69067
+   ],
+   [
+    "howto/regex#026",
+    0.68871
+   ],
+   [
+    "tutorial/stdlib#003",
+    0.68771
+   ],
+   [
+    "howto/regex#020",
+    0.68408
+   ],
+   [
+    "tutorial/controlflow#012",
+    0.68344
+   ],
+   [
+    "howto/regex#015",
+    0.68192
+   ],
+   [
+    "howto/regex#038",
+    0.67976
+   ],
+   [
+    "howto/regex#041",
+    0.67803
+   ],
+   [
+    "howto/regex#043",
+    0.67787
+   ],
+   [
+    "howto/regex#017",
+    0.67768
+   ]
+  ],
+  "fused": [
+   [
+    "howto/regex#052",
+    0.03279
+   ],
+   [
+    "howto/regex#021",
+    0.032
+   ],
+   [
+    "howto/regex#022",
+    0.032
+   ],
+   [
+    "howto/regex#018",
+    0.03125
+   ],
+   [
+    "howto/regex#053",
+    0.02942
+   ],
+   [
+    "howto/regex#019",
+    0.0278
+   ],
+   [
+    "howto/regex#043",
+    0.02736
+   ],
+   [
+    "howto/regex#038",
+    0.02727
+   ],
+   [
+    "tutorial/stdlib#003",
+    0.02686
+   ],
+   [
+    "howto/regex#017",
+    0.02532
+   ],
+   [
+    "howto/regex#004",
+    0.01538
+   ],
+   [
+    "howto/regex#042",
+    0.01538
+   ],
+   [
+    "howto/enum#031",
+    0.01515
+   ],
+   [
+    "howto/unicode#019",
+    0.01515
+   ],
+   [
+    "howto/regex#044",
+    0.01493
+   ],
+   [
+    "howto/regex#000",
+    0.01471
+   ],
+   [
+    "howto/enum#030",
+    0.01449
+   ],
+   [
+    "howto/regex#024",
+    0.01408
+   ],
+   [
+    "howto/regex#049",
+    0.01408
+   ],
+   [
+    "howto/regex#025",
+    0.01389
+   ]
+  ],
+  "reranked": [
+   [
+    "howto/regex#052",
+    3.37181
+   ],
+   [
+    "howto/regex#021",
+    1.74155
+   ],
+   [
+    "howto/regex#018",
+    -0.17663
+   ],
+   [
+    "howto/regex#022",
+    -0.50775
+   ],
+   [
+    "howto/regex#004",
+    -0.84566
+   ],
+   [
+    "howto/regex#038",
+    -3.3597
+   ],
+   [
+    "howto/regex#024",
+    -3.61623
+   ],
+   [
+    "howto/unicode#019",
+    -3.7271
+   ],
+   [
+    "howto/regex#025",
+    -4.03481
+   ],
+   [
+    "howto/regex#019",
+    -5.79662
+   ],
+   [
+    "howto/regex#044",
+    -6.16851
+   ],
+   [
+    "howto/regex#053",
+    -6.62706
+   ],
+   [
+    "howto/regex#043",
+    -7.07084
+   ],
+   [
+    "howto/enum#030",
+    -7.33695
+   ],
+   [
+    "howto/enum#031",
+    -8.12514
+   ],
+   [
+    "howto/regex#017",
+    -8.30677
+   ],
+   [
+    "howto/regex#000",
+    -8.9427
+   ],
+   [
+    "tutorial/stdlib#003",
+    -8.95439
+   ],
+   [
+    "howto/regex#042",
+    -9.59589
+   ],
+   [
+    "howto/regex#049",
+    -9.81633
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 5.73,
+  "dense": 47.69,
+  "fuse": 0.1,
+  "rerank": 4537.76,
+  "total": 4588.0
+ }
+}

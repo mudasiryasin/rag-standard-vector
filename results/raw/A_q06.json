@@ -1,0 +1,96 @@
+{
+ "system": "A",
+ "id": "q06",
+ "question": "Why does a list I set as a function's default argument still hold items from earlier calls?",
+ "run_at": "2026-12-16T03:23:04",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/controlflow#020",
+   "score": 0.80407,
+   "sections": [
+    "default-argument-values"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#default-argument-values"
+  },
+  {
+   "rank": 2,
+   "id": "tutorial/controlflow#030",
+   "score": 0.7513,
+   "sections": [
+    "arbitrary-argument-lists"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#arbitrary-argument-lists"
+  },
+  {
+   "rank": 3,
+   "id": "library/collections#027",
+   "score": 0.75031,
+   "sections": [
+    "defaultdict-examples"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/collections.html#defaultdict-examples"
+  },
+  {
+   "rank": 4,
+   "id": "tutorial/controlflow#031",
+   "score": 0.74883,
+   "sections": [
+    "unpacking-argument-lists"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#unpacking-argument-lists"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/controlflow#019",
+   "score": 0.74716,
+   "sections": [
+    "more-on-defining-functions",
+    "default-argument-values"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#more-on-defining-functions"
+  }
+ ],
+ "answer": "Because default argument values are evaluated only once—when the function is defined—not each time it is called. If the default is a mutable object such as a list, the same list instance is reused for every call, so items appended in one call remain in the list for later calls【1】.",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#default-argument-values"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  50.5,
+  50.3,
+  53.31,
+  52.8,
+  53.07
+ ],
+ "generation_s": 0.58,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1617,
+  "completion_tokens": 89,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "90",
+  "x-ratelimit-remaining-tokens": "6161",
+  "x-ratelimit-reset-requests": "2h24m0s",
+  "x-ratelimit-reset-tokens": "13.792s"
+ }
+}

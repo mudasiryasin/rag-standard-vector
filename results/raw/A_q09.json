@@ -1,0 +1,97 @@
+{
+ "system": "A",
+ "id": "q09",
+ "question": "Two of my projects need different versions of the same library. How do I stop them conflicting?",
+ "run_at": "2026-12-16T03:24:14",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "tutorial/venv#000",
+   "score": 0.72087,
+   "sections": [
+    "introduction"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/venv.html#introduction"
+  },
+  {
+   "rank": 2,
+   "id": "howto/argparse#022",
+   "score": 0.64331,
+   "sections": [
+    "specifying-ambiguous-arguments",
+    "conflicting-options"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/argparse.html#specifying-ambiguous-arguments"
+  },
+  {
+   "rank": 3,
+   "id": "library/pathlib#038",
+   "score": 0.6246,
+   "sections": [
+    "pathlib.Path.samefile"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.samefile"
+  },
+  {
+   "rank": 4,
+   "id": "tutorial/stdlib2#006",
+   "score": 0.61441,
+   "sections": [
+    "multi-threading"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/stdlib2.html#multi-threading"
+  },
+  {
+   "rank": 5,
+   "id": "tutorial/stdlib2#000",
+   "score": 0.61412,
+   "sections": [
+    "brief-tour-of-the-standard-library-part-ii",
+    "output-formatting"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/stdlib2.html#brief-tour-of-the-standard-library-part-ii"
+  }
+ ],
+ "answer": "Create a separate virtual environment for each project so each one can install and use its own version of the library without affecting the other [1].",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/tutorial/venv.html#introduction"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  35.53,
+  54.16,
+  38.23,
+  47.41,
+  40.45
+ ],
+ "generation_s": 1.701,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1292,
+  "completion_tokens": 54,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "87",
+  "x-ratelimit-remaining-tokens": "6610",
+  "x-ratelimit-reset-requests": "3h7m12s",
+  "x-ratelimit-reset-tokens": "10.424s"
+ }
+}

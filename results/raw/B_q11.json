@@ -1,0 +1,434 @@
+{
+ "system": "B",
+ "id": "q11",
+ "question": "Which argument of pandas.read_csv sets the data type of a column?",
+ "run_at": "2026-12-16T03:31:21",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/csv#006",
+   "score": -1.99461,
+   "sections": [
+    "csv.DictReader"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.DictReader"
+  },
+  {
+   "rank": 2,
+   "id": "library/csv#010",
+   "score": -4.16032,
+   "sections": [
+    "csv.unix_dialect",
+    "csv.Sniffer",
+    "csv.Sniffer.sniff",
+    "csv.Sniffer.has_header"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.unix_dialect"
+  },
+  {
+   "rank": 3,
+   "id": "library/csv#012",
+   "score": -4.64872,
+   "sections": [
+    "csv.QUOTE_NONNUMERIC",
+    "csv.QUOTE_NONE",
+    "csv.QUOTE_NOTNULL"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.QUOTE_NONNUMERIC"
+  },
+  {
+   "rank": 4,
+   "id": "library/csv#003",
+   "score": -4.70437,
+   "sections": [
+    "csv.writer"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.writer"
+  },
+  {
+   "rank": 5,
+   "id": "library/csv#001",
+   "score": -4.73398,
+   "sections": [
+    "module-contents",
+    "csv.reader"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#module-contents"
+  }
+ ],
+ "answer": "The provided context does not contain enough information to answer this question.",
+ "insufficient": true,
+ "cited_passages": [],
+ "cited_sources": [],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  5028.66,
+  4992.96,
+  4971.93,
+  5078.91,
+  5494.5
+ ],
+ "generation_s": 1.668,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1726,
+  "completion_tokens": 37,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "73",
+  "x-ratelimit-remaining-tokens": "6159",
+  "x-ratelimit-reset-requests": "6h28m48s",
+  "x-ratelimit-reset-tokens": "13.807s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "tutorial/datastructures#016",
+    12.29453
+   ],
+   [
+    "tutorial/datastructures#018",
+    7.57019
+   ],
+   [
+    "library/csv#010",
+    7.25627
+   ],
+   [
+    "tutorial/classes#026",
+    7.02148
+   ],
+   [
+    "tutorial/inputoutput#001",
+    6.75577
+   ],
+   [
+    "tutorial/inputoutput#010",
+    6.27662
+   ],
+   [
+    "howto/functional#011",
+    5.9802
+   ],
+   [
+    "tutorial/controlflow#021",
+    5.8803
+   ],
+   [
+    "tutorial/datastructures#017",
+    5.63132
+   ],
+   [
+    "howto/argparse#028",
+    5.57691
+   ],
+   [
+    "library/json#025",
+    5.45714
+   ],
+   [
+    "library/collections#036",
+    5.42215
+   ],
+   [
+    "howto/argparse#029",
+    5.41608
+   ],
+   [
+    "library/dataclasses#004",
+    5.2845
+   ],
+   [
+    "howto/unicode#008",
+    5.25916
+   ],
+   [
+    "library/json#004",
+    5.24064
+   ],
+   [
+    "tutorial/classes#018",
+    5.16669
+   ],
+   [
+    "library/csv#006",
+    5.09073
+   ],
+   [
+    "tutorial/classes#013",
+    5.06316
+   ],
+   [
+    "library/functools#014",
+    5.02144
+   ]
+  ],
+  "dense": [
+   [
+    "library/csv#001",
+    0.75868
+   ],
+   [
+    "library/csv#013",
+    0.73746
+   ],
+   [
+    "library/csv#003",
+    0.73132
+   ],
+   [
+    "library/csv#017",
+    0.72967
+   ],
+   [
+    "library/csv#006",
+    0.72496
+   ],
+   [
+    "library/csv#009",
+    0.71584
+   ],
+   [
+    "library/csv#000",
+    0.71543
+   ],
+   [
+    "library/csv#020",
+    0.70718
+   ],
+   [
+    "library/csv#012",
+    0.7068
+   ],
+   [
+    "library/csv#007",
+    0.70382
+   ],
+   [
+    "library/csv#018",
+    0.70061
+   ],
+   [
+    "library/dataclasses#006",
+    0.69072
+   ],
+   [
+    "tutorial/datastructures#018",
+    0.68985
+   ],
+   [
+    "tutorial/classes#026",
+    0.6874
+   ],
+   [
+    "library/csv#011",
+    0.68453
+   ],
+   [
+    "library/dataclasses#031",
+    0.68167
+   ],
+   [
+    "howto/descriptor#028",
+    0.68143
+   ],
+   [
+    "library/csv#016",
+    0.68105
+   ],
+   [
+    "library/csv#010",
+    0.6792
+   ],
+   [
+    "library/csv#005",
+    0.67874
+   ]
+  ],
+  "fused": [
+   [
+    "tutorial/datastructures#018",
+    0.02983
+   ],
+   [
+    "tutorial/classes#026",
+    0.02914
+   ],
+   [
+    "library/csv#010",
+    0.02853
+   ],
+   [
+    "library/csv#006",
+    0.02821
+   ],
+   [
+    "tutorial/datastructures#016",
+    0.01639
+   ],
+   [
+    "library/csv#001",
+    0.01639
+   ],
+   [
+    "library/csv#013",
+    0.01613
+   ],
+   [
+    "library/csv#003",
+    0.01587
+   ],
+   [
+    "library/csv#017",
+    0.01562
+   ],
+   [
+    "tutorial/inputoutput#001",
+    0.01538
+   ],
+   [
+    "tutorial/inputoutput#010",
+    0.01515
+   ],
+   [
+    "library/csv#009",
+    0.01515
+   ],
+   [
+    "howto/functional#011",
+    0.01493
+   ],
+   [
+    "library/csv#000",
+    0.01493
+   ],
+   [
+    "tutorial/controlflow#021",
+    0.01471
+   ],
+   [
+    "library/csv#020",
+    0.01471
+   ],
+   [
+    "tutorial/datastructures#017",
+    0.01449
+   ],
+   [
+    "library/csv#012",
+    0.01449
+   ],
+   [
+    "howto/argparse#028",
+    0.01429
+   ],
+   [
+    "library/csv#007",
+    0.01429
+   ]
+  ],
+  "reranked": [
+   [
+    "library/csv#006",
+    -1.99461
+   ],
+   [
+    "library/csv#010",
+    -4.16032
+   ],
+   [
+    "library/csv#012",
+    -4.64872
+   ],
+   [
+    "library/csv#003",
+    -4.70437
+   ],
+   [
+    "library/csv#001",
+    -4.73398
+   ],
+   [
+    "library/csv#000",
+    -5.03127
+   ],
+   [
+    "library/csv#007",
+    -5.29266
+   ],
+   [
+    "library/csv#017",
+    -6.16688
+   ],
+   [
+    "library/csv#009",
+    -6.20696
+   ],
+   [
+    "tutorial/datastructures#016",
+    -6.38486
+   ],
+   [
+    "library/csv#013",
+    -6.55815
+   ],
+   [
+    "library/csv#020",
+    -7.10235
+   ],
+   [
+    "tutorial/datastructures#018",
+    -7.76599
+   ],
+   [
+    "tutorial/classes#026",
+    -8.2635
+   ],
+   [
+    "howto/functional#011",
+    -9.04997
+   ],
+   [
+    "tutorial/controlflow#021",
+    -9.21322
+   ],
+   [
+    "tutorial/datastructures#017",
+    -10.23948
+   ],
+   [
+    "tutorial/inputoutput#010",
+    -10.79333
+   ],
+   [
+    "howto/argparse#028",
+    -10.79382
+   ],
+   [
+    "tutorial/inputoutput#001",
+    -11.29906
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 6.37,
+  "dense": 59.83,
+  "fuse": 0.08,
+  "rerank": 5431.67,
+  "total": 5494.39
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "system": "A",
+ "id": "q01",
+ "question": "What happens when functools.lru_cache is used with maxsize=None?",
+ "run_at": "2026-12-16T03:21:09",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/functools#005",
+   "score": 0.85408,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 2,
+   "id": "library/functools#004",
+   "score": 0.84667,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 3,
+   "id": "library/functools#008",
+   "score": 0.83343,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 4,
+   "id": "library/functools#007",
+   "score": 0.81696,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  },
+  {
+   "rank": 5,
+   "id": "library/functools#006",
+   "score": 0.81076,
+   "sections": [
+    "functools.lru_cache"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+  }
+ ],
+ "answer": "When `maxsize=None` is passed to `functools.lru_cache`, the LRU eviction policy is turned off, so the cache no longer discards old entries and can grow without any size limit [1][2].",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache",
+  "https://docs.python.org/release/3.13.18/library/functools.html#functools.lru_cache"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  46.73,
+  38.19,
+  39.51,
+  47.66,
+  44.9
+ ],
+ "generation_s": 1.479,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1620,
+  "completion_tokens": 83,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "95",
+  "x-ratelimit-remaining-tokens": "5356",
+  "x-ratelimit-reset-requests": "1h12m0s",
+  "x-ratelimit-reset-tokens": "19.83s"
+ }
+}

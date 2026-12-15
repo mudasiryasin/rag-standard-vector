@@ -1,0 +1,95 @@
+{
+ "system": "A",
+ "id": "q05",
+ "question": "What is the default max_workers of ThreadPoolExecutor in Python 3.13?",
+ "run_at": "2026-12-16T03:22:42",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/concurrent.futures#006",
+   "score": 0.86056,
+   "sections": [
+    "concurrent.futures.ThreadPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+  },
+  {
+   "rank": 2,
+   "id": "library/concurrent.futures#009",
+   "score": 0.83149,
+   "sections": [
+    "concurrent.futures.ProcessPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+  },
+  {
+   "rank": 3,
+   "id": "library/concurrent.futures#005",
+   "score": 0.8289,
+   "sections": [
+    "concurrent.futures.ThreadPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+  },
+  {
+   "rank": 4,
+   "id": "library/concurrent.futures#010",
+   "score": 0.8049,
+   "sections": [
+    "concurrent.futures.ProcessPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+  },
+  {
+   "rank": 5,
+   "id": "library/concurrent.futures#011",
+   "score": 0.79573,
+   "sections": [
+    "concurrent.futures.ProcessPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor"
+  }
+ ],
+ "answer": "In Python 3.13 the ThreadPoolExecutor defaults `max_workers` to  \n\n```python\nmin(32, (os.process_cpu_count() or 1) + 4)\n```  \n\ni.e., the smaller of 32 or the number of process‑visible CPUs + 4 (using 1 if the count is None)【1】.",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  41.91,
+  39.66,
+  47.4,
+  38.74,
+  47.17
+ ],
+ "generation_s": 1.39,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1628,
+  "completion_tokens": 222,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "91",
+  "x-ratelimit-remaining-tokens": "6289",
+  "x-ratelimit-reset-requests": "2h9m36s",
+  "x-ratelimit-reset-tokens": "12.832s"
+ }
+}

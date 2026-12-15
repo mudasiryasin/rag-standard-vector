@@ -1,0 +1,428 @@
+{
+ "system": "B",
+ "id": "q12",
+ "question": "What is the default value of reuse_port in socket.create_server?",
+ "run_at": "2026-12-16T03:31:54",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/collections#028",
+   "score": -6.1501,
+   "sections": [
+    "defaultdict-examples"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/collections.html#defaultdict-examples"
+  },
+  {
+   "rank": 2,
+   "id": "library/concurrent.futures#006",
+   "score": -6.2079,
+   "sections": [
+    "concurrent.futures.ThreadPoolExecutor"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor"
+  },
+  {
+   "rank": 3,
+   "id": "tutorial/controlflow#020",
+   "score": -6.21164,
+   "sections": [
+    "default-argument-values"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/tutorial/controlflow.html#default-argument-values"
+  },
+  {
+   "rank": 4,
+   "id": "library/dataclasses#027",
+   "score": -6.6999,
+   "sections": [
+    "default-factory-functions"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#default-factory-functions"
+  },
+  {
+   "rank": 5,
+   "id": "library/dataclasses#008",
+   "score": -6.9384,
+   "sections": [
+    "dataclasses.dataclass"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/dataclasses.html#dataclasses.dataclass"
+  }
+ ],
+ "answer": "The provided context does not contain enough information to answer this question.",
+ "insufficient": true,
+ "cited_passages": [],
+ "cited_sources": [],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  4960.03,
+  4885.65,
+  4861.54,
+  4975.69,
+  5045.7
+ ],
+ "generation_s": 3.766,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1364,
+  "completion_tokens": 34,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "72",
+  "x-ratelimit-remaining-tokens": "6516",
+  "x-ratelimit-reset-requests": "6h43m12s",
+  "x-ratelimit-reset-tokens": "11.129s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "library/pathlib#036",
+    11.86106
+   ],
+   [
+    "library/dataclasses#008",
+    10.26474
+   ],
+   [
+    "library/dataclasses#011",
+    10.24459
+   ],
+   [
+    "library/dataclasses#010",
+    10.05864
+   ],
+   [
+    "library/json#008",
+    9.38556
+   ],
+   [
+    "library/dataclasses#006",
+    9.28079
+   ],
+   [
+    "library/dataclasses#030",
+    9.14506
+   ],
+   [
+    "tutorial/datastructures#019",
+    9.0479
+   ],
+   [
+    "howto/logging#024",
+    9.01958
+   ],
+   [
+    "library/concurrent.futures#006",
+    8.98422
+   ],
+   [
+    "howto/functional#039",
+    8.81439
+   ],
+   [
+    "library/dataclasses#029",
+    8.79103
+   ],
+   [
+    "library/dataclasses#031",
+    8.69863
+   ],
+   [
+    "library/collections#030",
+    8.69627
+   ],
+   [
+    "howto/enum#031",
+    8.59947
+   ],
+   [
+    "tutorial/controlflow#019",
+    8.51638
+   ],
+   [
+    "howto/logging#034",
+    8.48881
+   ],
+   [
+    "library/csv#007",
+    8.47707
+   ],
+   [
+    "howto/descriptor#014",
+    8.45526
+   ],
+   [
+    "library/dataclasses#003",
+    8.41241
+   ]
+  ],
+  "dense": [
+   [
+    "library/dataclasses#008",
+    0.67996
+   ],
+   [
+    "tutorial/stdlib2#009",
+    0.66274
+   ],
+   [
+    "library/dataclasses#007",
+    0.64823
+   ],
+   [
+    "library/dataclasses#027",
+    0.64813
+   ],
+   [
+    "library/dataclasses#029",
+    0.64745
+   ],
+   [
+    "library/collections#028",
+    0.64596
+   ],
+   [
+    "howto/descriptor#042",
+    0.6434
+   ],
+   [
+    "library/dataclasses#009",
+    0.64063
+   ],
+   [
+    "howto/descriptor#039",
+    0.64019
+   ],
+   [
+    "library/collections#025",
+    0.63911
+   ],
+   [
+    "tutorial/controlflow#020",
+    0.63827
+   ],
+   [
+    "library/collections#027",
+    0.63613
+   ],
+   [
+    "howto/descriptor#045",
+    0.63343
+   ],
+   [
+    "library/dataclasses#028",
+    0.63311
+   ],
+   [
+    "howto/descriptor#043",
+    0.62976
+   ],
+   [
+    "howto/descriptor#044",
+    0.62917
+   ],
+   [
+    "tutorial/stdlib2#002",
+    0.62887
+   ],
+   [
+    "library/contextlib#025",
+    0.62705
+   ],
+   [
+    "library/dataclasses#010",
+    0.62582
+   ],
+   [
+    "library/contextlib#027",
+    0.62487
+   ]
+  ],
+  "fused": [
+   [
+    "library/dataclasses#008",
+    0.03252
+   ],
+   [
+    "library/dataclasses#029",
+    0.02927
+   ],
+   [
+    "library/dataclasses#010",
+    0.02828
+   ],
+   [
+    "library/pathlib#036",
+    0.01639
+   ],
+   [
+    "tutorial/stdlib2#009",
+    0.01613
+   ],
+   [
+    "library/dataclasses#007",
+    0.01587
+   ],
+   [
+    "library/dataclasses#011",
+    0.01587
+   ],
+   [
+    "library/dataclasses#027",
+    0.01562
+   ],
+   [
+    "library/json#008",
+    0.01538
+   ],
+   [
+    "library/dataclasses#006",
+    0.01515
+   ],
+   [
+    "library/collections#028",
+    0.01515
+   ],
+   [
+    "howto/descriptor#042",
+    0.01493
+   ],
+   [
+    "library/dataclasses#030",
+    0.01493
+   ],
+   [
+    "tutorial/datastructures#019",
+    0.01471
+   ],
+   [
+    "library/dataclasses#009",
+    0.01471
+   ],
+   [
+    "howto/descriptor#039",
+    0.01449
+   ],
+   [
+    "howto/logging#024",
+    0.01449
+   ],
+   [
+    "library/collections#025",
+    0.01429
+   ],
+   [
+    "library/concurrent.futures#006",
+    0.01429
+   ],
+   [
+    "tutorial/controlflow#020",
+    0.01408
+   ]
+  ],
+  "reranked": [
+   [
+    "library/collections#028",
+    -6.1501
+   ],
+   [
+    "library/concurrent.futures#006",
+    -6.2079
+   ],
+   [
+    "tutorial/controlflow#020",
+    -6.21164
+   ],
+   [
+    "library/dataclasses#027",
+    -6.6999
+   ],
+   [
+    "library/dataclasses#008",
+    -6.9384
+   ],
+   [
+    "library/collections#025",
+    -6.98973
+   ],
+   [
+    "library/dataclasses#009",
+    -7.57926
+   ],
+   [
+    "library/dataclasses#029",
+    -7.81142
+   ],
+   [
+    "library/dataclasses#011",
+    -8.69253
+   ],
+   [
+    "tutorial/stdlib2#009",
+    -8.88302
+   ],
+   [
+    "library/dataclasses#030",
+    -9.29353
+   ],
+   [
+    "library/dataclasses#007",
+    -9.37312
+   ],
+   [
+    "library/dataclasses#010",
+    -9.5984
+   ],
+   [
+    "library/dataclasses#006",
+    -10.19071
+   ],
+   [
+    "library/json#008",
+    -10.285
+   ],
+   [
+    "howto/logging#024",
+    -10.53597
+   ],
+   [
+    "tutorial/datastructures#019",
+    -10.66865
+   ],
+   [
+    "howto/descriptor#039",
+    -10.89404
+   ],
+   [
+    "howto/descriptor#042",
+    -11.02759
+   ],
+   [
+    "library/pathlib#036",
+    -11.13806
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 6.21,
+  "dense": 62.04,
+  "fuse": 0.12,
+  "rerank": 4980.77,
+  "total": 5045.6
+ }
+}

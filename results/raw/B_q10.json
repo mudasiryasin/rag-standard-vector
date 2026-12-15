@@ -1,0 +1,435 @@
+{
+ "system": "B",
+ "id": "q10",
+ "question": "If two records tie on the value I'm ordering by, do they stay in their original order?",
+ "run_at": "2026-12-16T03:30:49",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "howto/sorting#007",
+   "score": 0.59476,
+   "sections": [
+    "sort-stability-and-complex-sorts"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/sorting.html#sort-stability-and-complex-sorts"
+  },
+  {
+   "rank": 2,
+   "id": "howto/sorting#011",
+   "score": -2.89865,
+   "sections": [
+    "odds-and-ends"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/howto/sorting.html#odds-and-ends"
+  },
+  {
+   "rank": 3,
+   "id": "library/csv#006",
+   "score": -2.92847,
+   "sections": [
+    "csv.DictReader"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/csv.html#csv.DictReader"
+  },
+  {
+   "rank": 4,
+   "id": "library/collections#042",
+   "score": -4.1582,
+   "sections": [
+    "ordereddict-examples-and-recipes"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/collections.html#ordereddict-examples-and-recipes"
+  },
+  {
+   "rank": 5,
+   "id": "library/collections#040",
+   "score": -4.43232,
+   "sections": [
+    "collections.OrderedDict.popitem",
+    "collections.OrderedDict.move_to_end"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/collections.html#collections.OrderedDict.popitem"
+  }
+ ],
+ "answer": "Yes. Python’s sorting is stable, so when multiple records have the same key their original relative order is preserved [1][2].",
+ "insufficient": false,
+ "cited_passages": [
+  1,
+  2
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/howto/sorting.html#sort-stability-and-complex-sorts",
+  "https://docs.python.org/release/3.13.18/howto/sorting.html#odds-and-ends"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  5821.99,
+  5588.36,
+  5285.66,
+  5618.02,
+  5300.45
+ ],
+ "generation_s": 0.812,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1501,
+  "completion_tokens": 55,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "74",
+  "x-ratelimit-remaining-tokens": "6384",
+  "x-ratelimit-reset-requests": "6h14m24s",
+  "x-ratelimit-reset-tokens": "12.12s"
+ },
+ "stages": {
+  "bm25": [
+   [
+    "howto/sorting#009",
+    21.62115
+   ],
+   [
+    "howto/sorting#007",
+    21.3879
+   ],
+   [
+    "library/csv#006",
+    16.23502
+   ],
+   [
+    "tutorial/datastructures#027",
+    15.30093
+   ],
+   [
+    "howto/sorting#010",
+    14.7853
+   ],
+   [
+    "library/csv#005",
+    14.71535
+   ],
+   [
+    "howto/sorting#011",
+    14.48149
+   ],
+   [
+    "library/itertools#018",
+    13.73956
+   ],
+   [
+    "library/json#008",
+    13.71789
+   ],
+   [
+    "howto/regex#015",
+    13.12014
+   ],
+   [
+    "tutorial/controlflow#023",
+    12.94249
+   ],
+   [
+    "library/itertools#010",
+    12.53964
+   ],
+   [
+    "library/itertools#009",
+    12.46044
+   ],
+   [
+    "howto/unicode#023",
+    12.15252
+   ],
+   [
+    "howto/logging#011",
+    12.13155
+   ],
+   [
+    "library/collections#042",
+    12.05519
+   ],
+   [
+    "howto/functional#010",
+    12.01709
+   ],
+   [
+    "library/dataclasses#001",
+    11.95361
+   ],
+   [
+    "howto/logging#014",
+    11.49334
+   ],
+   [
+    "tutorial/datastructures#007",
+    11.44885
+   ]
+  ],
+  "dense": [
+   [
+    "howto/sorting#007",
+    0.68125
+   ],
+   [
+    "howto/sorting#011",
+    0.66859
+   ],
+   [
+    "library/collections#041",
+    0.65522
+   ],
+   [
+    "library/collections#040",
+    0.65374
+   ],
+   [
+    "library/collections#010",
+    0.64298
+   ],
+   [
+    "library/collections#042",
+    0.63409
+   ],
+   [
+    "library/collections#038",
+    0.6194
+   ],
+   [
+    "howto/sorting#006",
+    0.61861
+   ],
+   [
+    "library/collections#039",
+    0.61391
+   ],
+   [
+    "howto/sorting#008",
+    0.61151
+   ],
+   [
+    "howto/sorting#012",
+    0.61077
+   ],
+   [
+    "library/collections#044",
+    0.60852
+   ],
+   [
+    "howto/enum#040",
+    0.60391
+   ],
+   [
+    "howto/enum#039",
+    0.60281
+   ],
+   [
+    "library/collections#043",
+    0.60158
+   ],
+   [
+    "tutorial/datastructures#027",
+    0.59688
+   ],
+   [
+    "tutorial/datastructures#003",
+    0.59656
+   ],
+   [
+    "howto/sorting#009",
+    0.5944
+   ],
+   [
+    "library/functools#009",
+    0.59258
+   ],
+   [
+    "howto/regex#009",
+    0.59168
+   ]
+  ],
+  "fused": [
+   [
+    "howto/sorting#007",
+    0.03252
+   ],
+   [
+    "howto/sorting#011",
+    0.03105
+   ],
+   [
+    "howto/sorting#009",
+    0.02921
+   ],
+   [
+    "tutorial/datastructures#027",
+    0.02878
+   ],
+   [
+    "library/collections#042",
+    0.02831
+   ],
+   [
+    "library/csv#006",
+    0.01587
+   ],
+   [
+    "library/collections#041",
+    0.01587
+   ],
+   [
+    "library/collections#040",
+    0.01562
+   ],
+   [
+    "howto/sorting#010",
+    0.01538
+   ],
+   [
+    "library/collections#010",
+    0.01538
+   ],
+   [
+    "library/csv#005",
+    0.01515
+   ],
+   [
+    "library/collections#038",
+    0.01493
+   ],
+   [
+    "howto/sorting#006",
+    0.01471
+   ],
+   [
+    "library/itertools#018",
+    0.01471
+   ],
+   [
+    "library/json#008",
+    0.01449
+   ],
+   [
+    "library/collections#039",
+    0.01449
+   ],
+   [
+    "howto/regex#015",
+    0.01429
+   ],
+   [
+    "howto/sorting#008",
+    0.01429
+   ],
+   [
+    "tutorial/controlflow#023",
+    0.01408
+   ],
+   [
+    "howto/sorting#012",
+    0.01408
+   ]
+  ],
+  "reranked": [
+   [
+    "howto/sorting#007",
+    0.59476
+   ],
+   [
+    "howto/sorting#011",
+    -2.89865
+   ],
+   [
+    "library/csv#006",
+    -2.92847
+   ],
+   [
+    "library/collections#042",
+    -4.1582
+   ],
+   [
+    "library/collections#040",
+    -4.43232
+   ],
+   [
+    "howto/sorting#009",
+    -4.46655
+   ],
+   [
+    "tutorial/datastructures#027",
+    -7.29275
+   ],
+   [
+    "library/collections#038",
+    -7.63235
+   ],
+   [
+    "library/itertools#018",
+    -7.69667
+   ],
+   [
+    "library/collections#010",
+    -8.17831
+   ],
+   [
+    "library/collections#039",
+    -8.66716
+   ],
+   [
+    "library/collections#041",
+    -8.75233
+   ],
+   [
+    "howto/sorting#010",
+    -8.8036
+   ],
+   [
+    "howto/sorting#012",
+    -9.52388
+   ],
+   [
+    "library/csv#005",
+    -9.67891
+   ],
+   [
+    "howto/sorting#006",
+    -9.8635
+   ],
+   [
+    "tutorial/controlflow#023",
+    -10.27812
+   ],
+   [
+    "library/json#008",
+    -10.82265
+   ],
+   [
+    "howto/sorting#008",
+    -10.8825
+   ],
+   [
+    "howto/regex#015",
+    -11.1731
+   ]
+  ]
+ },
+ "stage_ms_last_run": {
+  "bm25": 10.02,
+  "dense": 67.49,
+  "fuse": 0.11,
+  "rerank": 5230.2,
+  "total": 5300.35
+ }
+}

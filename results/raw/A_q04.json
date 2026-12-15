@@ -1,0 +1,99 @@
+{
+ "system": "A",
+ "id": "q04",
+ "question": "What does Path.mkdir do if the directory already exists and exist_ok is left at its default?",
+ "run_at": "2026-12-16T03:22:18",
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f",
+ "hits": [
+  {
+   "rank": 1,
+   "id": "library/pathlib#049",
+   "score": 0.80618,
+   "sections": [
+    "pathlib.Path.touch",
+    "pathlib.Path.mkdir"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.touch"
+  },
+  {
+   "rank": 2,
+   "id": "library/pathlib#052",
+   "score": 0.7472,
+   "sections": [
+    "pathlib.Path.replace",
+    "pathlib.Path.unlink",
+    "pathlib.Path.rmdir"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.replace"
+  },
+  {
+   "rank": 3,
+   "id": "library/pathlib#059",
+   "score": 0.72574,
+   "sections": [
+    "comparison-to-the-os-and-os-path-modules"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#comparison-to-the-os-and-os-path-modules"
+  },
+  {
+   "rank": 4,
+   "id": "library/pathlib#007",
+   "score": 0.72352,
+   "sections": [
+    "operators"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#operators"
+  },
+  {
+   "rank": 5,
+   "id": "library/pathlib#002",
+   "score": 0.71827,
+   "sections": [
+    "basic-use",
+    "pathlib.UnsupportedOperation"
+   ],
+   "url": "https://docs.python.org/release/3.13.18/library/pathlib.html#basic-use"
+  }
+ ],
+ "answer": "Path.mkdir raises FileExistsError when the target directory already exists, because the default value of exist_ok is False [1].",
+ "insufficient": false,
+ "cited_passages": [
+  1
+ ],
+ "cited_sources": [
+  "https://docs.python.org/release/3.13.18/library/pathlib.html#pathlib.Path.touch"
+ ],
+ "bad_citations": [],
+ "retrieval_ms_runs": [
+  61.88,
+  59.41,
+  56.92,
+  62.02,
+  59.68
+ ],
+ "generation_s": 1.556,
+ "groq_requests": 1,
+ "model": "openai/gpt-oss-120b",
+ "usage": {
+  "prompt_tokens": 1367,
+  "completion_tokens": 58,
+  "finish_reason": "stop"
+ },
+ "settings": {
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "seed": 42,
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1024,
+  "timeout_s": 60
+ },
+ "limits": {
+  "x-ratelimit-limit-requests": "100",
+  "x-ratelimit-limit-tokens": "8000",
+  "x-ratelimit-remaining-requests": "92",
+  "x-ratelimit-remaining-tokens": "6550",
+  "x-ratelimit-reset-requests": "1h55m12s",
+  "x-ratelimit-reset-tokens": "10.875s"
+ }
+}
