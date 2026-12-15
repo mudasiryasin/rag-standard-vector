@@ -1,8 +1,8 @@
 """Run the 12 frozen questions through one system and save one JSON file per question.
 
 Run it with that system's own environment, so each system uses its own code, index and settings:
-    uv run --project ../rag-standard-vector   python run_eval.py A
-    uv run --project ../rag-hybrid-reranking  python run_eval.py B
+    uv run --project <path to rag-standard-vector>   python run_eval.py A
+    uv run --project <path to rag-hybrid-reranking>  python run_eval.py B
 Finished questions are skipped, so an interrupted run can be resumed.
 """
 import hashlib

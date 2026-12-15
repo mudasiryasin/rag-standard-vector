@@ -5,7 +5,11 @@ import statistics as st
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPOS = {"A": HERE.parent / "rag-standard-vector", "B": HERE.parent / "rag-hybrid-reranking"}
+# Both projects must sit side by side in one folder. This file also works from inside a project's results/ folder.
+BASE = next((p for p in HERE.parents if (p / "rag-standard-vector").is_dir() and (p / "rag-hybrid-reranking").is_dir()), None)
+if BASE is None:
+    raise SystemExit("Put rag-standard-vector and rag-hybrid-reranking side by side in one folder, then run this again.")
+REPOS = {"A": BASE / "rag-standard-vector", "B": BASE / "rag-hybrid-reranking"}
 NAMES = {"A": "RAG A: Standard Vector", "B": "RAG B: Hybrid with Reranking"}
 
 

@@ -19,6 +19,10 @@ Date: 2026-12-16. Figures come from `SUMMARY.md`, which `score.py` generates fro
 - The answers were checked against their passages with an AI model, not by an independent human reviewer.
 - q01 and q11 were run once before the evaluation, as the example traces. Nothing was tuned after that, or after these results.
 
+## Repeating it
+
+Clone both projects side by side. From a project's `results/` folder, `uv run python score.py` recalculates the tables from the saved raw results, without any requests. To make new answers, delete the files in `raw/` and use `run_eval.py`, which needs a Groq key.
+
 ## Run details
 
 - 24 Groq requests, no retries and no rate-limit errors.
