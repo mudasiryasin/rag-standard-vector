@@ -96,6 +96,8 @@ The tests use fake models and a mocked Groq client, so they need no key or netwo
 - The test that repeats the full chunking needs the embedding model files. Run `ask` once to download them.
 - The test that makes a real Groq request runs only with `RUN_API_TESTS=1`.
 
+[`TESTING.md`](TESTING.md) records what was checked and what was not.
+
 ## Dependencies
 
 Exact versions are pinned in `pyproject.toml` and `uv.lock`.
