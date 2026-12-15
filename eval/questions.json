@@ -1,0 +1,204 @@
+{
+ "corpus": "Python 3.13.18 documentation, 30 pages",
+ "frozen": "2026-12-16, before either RAG system was built or run",
+ "rules": {
+  "section_hit": "Primary. A retrieved chunk is relevant if it is from an expected page and its 'sections' list contains that expected section.",
+  "evidence_hit": "Secondary, stricter. The chunk is also required to contain at least one evidence quote (whitespace ignored).",
+  "hit@k and MRR": "Use the 10 answerable questions only. MRR uses the rank of the first relevant chunk in the top 5, or 0 if there is none.",
+  "unanswerable": "Correct if the system says the context does not contain the answer. Reported separately.",
+  "changes": "No edits after freezing. Any later change is disclosed in the report."
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "type": "exact-term",
+   "answerable": true,
+   "question": "What happens when functools.lru_cache is used with maxsize=None?",
+   "expected_sections": [
+    {
+     "page": "library/functools",
+     "section": "functools.lru_cache"
+    }
+   ],
+   "evidence": [
+    "the LRU feature is disabled and the cache can grow without bound"
+   ],
+   "reference_answer": "The LRU feature is disabled and the cache can grow without bound."
+  },
+  {
+   "id": "q02",
+   "type": "exact-term",
+   "answerable": true,
+   "question": "What does the strict parameter of itertools.batched do?",
+   "expected_sections": [
+    {
+     "page": "library/itertools",
+     "section": "itertools.batched"
+    }
+   ],
+   "evidence": [
+    "If strict is true, will raise a ValueError if the final batch is shorter than n."
+   ],
+   "reference_answer": "If strict is true, a ValueError is raised when the final batch is shorter than n."
+  },
+  {
+   "id": "q03",
+   "type": "exact-term",
+   "answerable": true,
+   "question": "How does the re.VERBOSE flag treat whitespace in a pattern?",
+   "expected_sections": [
+    {
+     "page": "howto/regex",
+     "section": "using-re-verbose"
+    },
+    {
+     "page": "howto/regex",
+     "section": "compilation-flags"
+    }
+   ],
+   "evidence": [
+    "Whitespace in the regular expression that isn’t inside a character class is ignored.",
+    "whitespace within the RE string is ignored, except when the whitespace is in a character class or preceded by an unescaped backslash"
+   ],
+   "reference_answer": "Whitespace is ignored, except inside a character class or after an unescaped backslash."
+  },
+  {
+   "id": "q04",
+   "type": "exact-term",
+   "answerable": true,
+   "question": "What does Path.mkdir do if the directory already exists and exist_ok is left at its default?",
+   "expected_sections": [
+    {
+     "page": "library/pathlib",
+     "section": "pathlib.Path.mkdir"
+    }
+   ],
+   "evidence": [
+    "If exist_ok is false (the default), FileExistsError is raised if the target directory already exists."
+   ],
+   "reference_answer": "exist_ok defaults to False, so FileExistsError is raised."
+  },
+  {
+   "id": "q05",
+   "type": "exact-term",
+   "answerable": true,
+   "question": "What is the default max_workers of ThreadPoolExecutor in Python 3.13?",
+   "expected_sections": [
+    {
+     "page": "library/concurrent.futures",
+     "section": "concurrent.futures.ThreadPoolExecutor"
+    }
+   ],
+   "evidence": [
+    "Default value of max_workers is changed to min(32, (os.process_cpu_count() or 1) + 4)."
+   ],
+   "reference_answer": "min(32, (os.process_cpu_count() or 1) + 4)."
+  },
+  {
+   "id": "q06",
+   "type": "paraphrased",
+   "answerable": true,
+   "question": "Why does a list I set as a function's default argument still hold items from earlier calls?",
+   "expected_sections": [
+    {
+     "page": "tutorial/controlflow",
+     "section": "default-argument-values"
+    }
+   ],
+   "evidence": [
+    "The default value is evaluated only once."
+   ],
+   "reference_answer": "The default is evaluated only once, so the same list is shared between calls. Use None as the default and create the list inside the function."
+  },
+  {
+   "id": "q07",
+   "type": "paraphrased",
+   "answerable": true,
+   "question": "Why doesn't adding one tenth three times give exactly three tenths?",
+   "expected_sections": [
+    {
+     "page": "tutorial/floatingpoint",
+     "section": "floating-point-arithmetic-issues-and-limitations"
+    },
+    {
+     "page": "tutorial/floatingpoint",
+     "section": "representation-error"
+    }
+   ],
+   "evidence": [
+    "most decimal fractions cannot be represented exactly as binary fractions",
+    "the decimal value 0.1 cannot be represented exactly as a base 2 fraction",
+    "since 0.1 is not exactly 1/10, summing three values of 0.1 may not yield exactly 0.3, either",
+    "some (most, actually) decimal fractions cannot be represented exactly as binary (base 2) fractions"
+   ],
+   "reference_answer": "0.1 cannot be represented exactly in binary floating point, so the small errors add up."
+  },
+  {
+   "id": "q08",
+   "type": "paraphrased",
+   "answerable": true,
+   "question": "How can I guarantee that some code runs at the end, whether or not something went wrong?",
+   "expected_sections": [
+    {
+     "page": "tutorial/errors",
+     "section": "defining-clean-up-actions"
+    }
+   ],
+   "evidence": [
+    "The finally clause runs whether or not the try statement produces an exception."
+   ],
+   "reference_answer": "Put it in the finally clause of a try statement, which runs whether or not an exception occurs."
+  },
+  {
+   "id": "q09",
+   "type": "paraphrased",
+   "answerable": true,
+   "question": "Two of my projects need different versions of the same library. How do I stop them conflicting?",
+   "expected_sections": [
+    {
+     "page": "tutorial/venv",
+     "section": "introduction"
+    }
+   ],
+   "evidence": [
+    "The solution for this problem is to create a virtual environment",
+    "Different applications can then use different virtual environments."
+   ],
+   "reference_answer": "Give each project its own virtual environment, with its own installed versions."
+  },
+  {
+   "id": "q10",
+   "type": "paraphrased",
+   "answerable": true,
+   "question": "If two records tie on the value I'm ordering by, do they stay in their original order?",
+   "expected_sections": [
+    {
+     "page": "howto/sorting",
+     "section": "sort-stability-and-complex-sorts"
+    }
+   ],
+   "evidence": [
+    "Sorts are guaranteed to be stable. That means that when multiple records have the same key, their original order is preserved."
+   ],
+   "reference_answer": "Yes. Python sorts are stable, so records with equal keys keep their original order."
+  },
+  {
+   "id": "q11",
+   "type": "unanswerable",
+   "answerable": false,
+   "question": "Which argument of pandas.read_csv sets the data type of a column?",
+   "expected_sections": [],
+   "evidence": [],
+   "reference_answer": null
+  },
+  {
+   "id": "q12",
+   "type": "unanswerable",
+   "answerable": false,
+   "question": "What is the default value of reuse_port in socket.create_server?",
+   "expected_sections": [],
+   "evidence": [],
+   "reference_answer": null
+  }
+ ]
+}

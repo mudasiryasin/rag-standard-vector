@@ -1,0 +1,17 @@
+{
+ "count": 874,
+ "min": 57,
+ "mean": 286.9,
+ "median": 306.0,
+ "max": 382,
+ "over_512": 0,
+ "over_hard_max_450": 0,
+ "under_50": 0,
+ "settings": {
+  "target": 350,
+  "overlap": 50,
+  "hard_max": 450,
+  "tokenizer": "bge-small-en-v1.5, special tokens counted"
+ },
+ "chunks_sha256": "9785e5d9c6ab4bdad436a85090c086c6a6d03496f7885e191e7e15c2ba9c433f"
+}
