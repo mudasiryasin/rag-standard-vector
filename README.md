@@ -137,7 +137,3 @@ examples/        traces of real runs
 results/         evaluation of both systems
 tests/           automated tests
 ```
-
-## Documents and licence
-
-The documents are pages of the Python 3.13.18 documentation, Copyright © 2001-2024 Python Software Foundation, used under the PSF License Version 2. See [`SOURCES.md`](SOURCES.md) for every link and the changes made, and [`LICENSE-PYTHON-DOCS.txt`](LICENSE-PYTHON-DOCS.txt) for the licence. This project is not affiliated with the Python Software Foundation.
